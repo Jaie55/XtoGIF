@@ -20,9 +20,11 @@
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "resolveJsonModule": true,
+    "isolatedModules": true,
     "sourceMap": true,
     "lib": ["DOM", "DOM.Iterable", "ESNext", "WebWorker"],
     "types": ["@types/wicg-file-system-access", "@types/chrome"],
+    "ignoreDeprecations": "6.0",
     "forceConsistentCasingInFileNames": true,
     "paths": {
       "#domain/*": ["./src/domain/*"],

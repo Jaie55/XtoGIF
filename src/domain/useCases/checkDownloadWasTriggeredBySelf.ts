@@ -15,9 +15,10 @@ type CheckDownloadWasTriggeredBySelfCommand = {
   allowJSON?: boolean
 }
 
-export class CheckDownloadWasTriggeredBySelf
-  implements UseCase<CheckDownloadWasTriggeredBySelfCommand, boolean>
-{
+export class CheckDownloadWasTriggeredBySelf implements UseCase<
+  CheckDownloadWasTriggeredBySelfCommand,
+  boolean
+> {
   constructor(readonly extensionId: string) {}
 
   private isSameExtension(downloadItem: DownloadItem): boolean {
@@ -30,7 +31,7 @@ export class CheckDownloadWasTriggeredBySelf
    */
   process(command: CheckDownloadWasTriggeredBySelfCommand): boolean {
     if (!this.isSameExtension(command.item)) return false
-    if (command.item.url.endsWith('TEST.data'))
+    if (isTestData(command.item))
       return (command.ignoreTestData ?? true) ? false : true
     if (command.allowJSON) return true
 
@@ -40,3 +41,6 @@ export class CheckDownloadWasTriggeredBySelf
 
 const isJSON = (downloadItem: DownloadItem): boolean =>
   downloadItem?.mime === 'application/json'
+
+const isTestData = (downloadItem: DownloadItem): boolean =>
+  downloadItem.url.endsWith('TEST.data')

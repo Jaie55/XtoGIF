@@ -31,8 +31,7 @@ export const enum AuthType {
 export abstract class GraphQLCommand<
   Input extends LiteralObject,
   Output extends MetadataBearer,
-> implements Command<Input, Output>
-{
+> implements Command<Input, Output> {
   readonly bearerToken =
     'AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA'
 
@@ -80,29 +79,21 @@ export abstract class GraphQLCommand<
   }
 
   protected makeAuthHeaders(csrfToken: string, transactionId?: string) {
-    if (this.authType === AuthType.Guest) {
-      return new Headers([
-        ['x-twitter-active-user', 'yes'],
-        ['x-guest-token', csrfToken],
-      ])
+    const headers = new Headers([['x-twitter-active-user', 'yes']])
+
+    switch (this.authType) {
+      case AuthType.Guest:
+        headers.append('x-guest-token', csrfToken)
+        break
+      case AuthType.Auth:
+        headers.append('x-csrf-token', csrfToken)
+        headers.append('x-guest-token', csrfToken)
+        break
     }
 
-    if (this.authType === AuthType.Auth) {
-      return transactionId
-        ? new Headers([
-            ['x-twitter-active-user', 'yes'],
-            ['x-csrf-token', csrfToken],
-            ['x-guest-token', csrfToken],
-            ['x-client-transaction-id', transactionId],
-          ])
-        : new Headers([
-            ['x-twitter-active-user', 'yes'],
-            ['x-csrf-token', csrfToken],
-            ['x-guest-token', csrfToken],
-          ])
-    }
+    if (transactionId) headers.append('x-client-transaction-id', transactionId)
 
-    return new Headers()
+    return headers
   }
 
   protected makeHeaders(headers: Headers): Headers {

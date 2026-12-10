@@ -1,3 +1,5 @@
+import noUnsupportedApi from './eslint-rules/no-unsupported-api.mjs'
+import noUsingInReactFunctions from './eslint-rules/no-using-in-react-functions.mjs'
 import requireMetricsFlag from './eslint-rules/require-metrics-flag.mjs'
 import js from '@eslint/js'
 import tsPlugin from '@typescript-eslint/eslint-plugin'
@@ -14,6 +16,8 @@ export default tseslint.config(
       '**/dist/**',
       '**/node_modules/**',
       '**/coverage/**',
+      'webpack/loaders/**',
+      'bdd-gen/**',
     ],
   },
   {
@@ -31,13 +35,16 @@ export default tseslint.config(
       parserOptions: {
         ecmaVersion: 2022,
         sourceType: 'module',
+        tsconfigRootDir: import.meta.dirname,
       },
     },
     plugins: {
       '@typescript-eslint': tsPlugin,
-      'react-hooks': reactHookPlugin,
       'require-metrics-flag': {
         rules: { 'require-metrics-flag': requireMetricsFlag },
+      },
+      'no-using-in-react-functions': {
+        rules: { 'no-using-in-react-functions': noUsingInReactFunctions },
       },
     },
     rules: {
@@ -47,6 +54,7 @@ export default tseslint.config(
       eqeqeq: ['error', 'always'],
       'no-console': 'warn',
       'require-metrics-flag/require-metrics-flag': 'error',
+      'no-using-in-react-functions/no-using-in-react-functions': 'error',
       'sort-imports': [
         'error',
         {
@@ -57,8 +65,15 @@ export default tseslint.config(
           allowSeparatedGroups: true,
         },
       ],
-      'react-hooks/rules-of-hooks': 'error',
-      'react-hooks/exhaustive-deps': 'warn',
+      // ponytail: syntactic only; misses React.useState and `[x, _]`.
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector:
+            'VariableDeclarator[id.type="ArrayPattern"][id.elements.length=1][init.callee.name="useState"]',
+          message: 'useState without setter: use useRef or a constant.',
+        },
+      ],
       '@typescript-eslint/no-unused-vars': [
         'error',
         {
@@ -78,6 +93,24 @@ export default tseslint.config(
     rules: {
       'no-console': 'off',
     },
+  },
+  {
+    // Runs in x.com's page world without polyfills, so only native APIs of every target.
+    files: ['src/injections/**/*.ts'],
+    ignores: ['**/*.test.ts'],
+    plugins: {
+      'no-unsupported-api': {
+        rules: { 'no-unsupported-api': noUnsupportedApi },
+      },
+    },
+    rules: { 'no-unsupported-api/no-unsupported-api': 'error' },
+  },
+  {
+    files: ['src/**/*.tsx'],
+    plugins: {
+      'react-hooks': reactHookPlugin,
+    },
+    rules: { ...reactHookPlugin.configs['recommended-latest'].rules },
   },
   eslintConfigPrettier
 )

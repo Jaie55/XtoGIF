@@ -6,7 +6,7 @@
 import { getText } from '#libs/i18n'
 
 export class TweetNotificationButton {
-  static viewTweet(): chrome.notifications.ButtonOptions {
+  static viewTweet(): chrome.notifications.NotificationButton {
     return {
       title: getText('View', 'notification:tweet:button'),
     }
@@ -14,7 +14,7 @@ export class TweetNotificationButton {
 }
 
 export class DownloadNotificationButton {
-  static retryDownload(): chrome.notifications.ButtonOptions {
+  static retryDownload(): chrome.notifications.NotificationButton {
     return {
       title: getText('Retry', 'notification:tweet:button'),
     }
@@ -22,12 +22,12 @@ export class DownloadNotificationButton {
 }
 
 export class FilenameNotificationButton {
-  static ignore(): chrome.notifications.ButtonOptions {
+  static ignore(): chrome.notifications.NotificationButton {
     return {
       title: getText('Ignore', 'notification:filename:button'),
     }
   }
-  static diagnose(): chrome.notifications.ButtonOptions {
+  static diagnose(): chrome.notifications.NotificationButton {
     return {
       title: getText('Diagnose', 'notification:filename:button'),
     }

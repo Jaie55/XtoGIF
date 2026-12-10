@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`unit test for GeneralOptions component can render properly 1`] = `
 <div>
@@ -45,6 +45,7 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -98,10 +99,15 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-2"
@@ -363,12 +369,13 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_5_"
                 placeholder="twitter_media_harvest"
                 value="download"
@@ -383,6 +390,7 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -459,7 +467,7 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -478,6 +486,7 @@ exports[`unit test for GeneralOptions component can render properly 1`] = `
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -567,6 +576,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -620,10 +630,15 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-3"
@@ -885,12 +900,13 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_d_"
                 placeholder="twitter_media_harvest"
                 value="download"
@@ -905,6 +921,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -981,7 +998,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -1000,6 +1017,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -1089,6 +1107,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -1142,10 +1161,15 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-3"
@@ -1407,12 +1431,13 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_d_"
                 placeholder="twitter_media_harvest"
                 value="download"
@@ -1427,6 +1452,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -1503,7 +1529,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -1522,6 +1548,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -1610,6 +1637,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -1663,10 +1691,15 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-3"
@@ -1928,15 +1961,16 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_d_"
                 placeholder="twitter_media_harvest"
-                value="downloada-valid-dir"
+                value="a-valid-dir"
               />
             </div>
             <div
@@ -1948,6 +1982,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -2024,7 +2059,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -2043,6 +2078,7 @@ exports[`unit test for GeneralOptions component test user behavior in chrome the
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -2132,6 +2168,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -2185,10 +2222,15 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-4"
@@ -2450,12 +2492,13 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_l_"
                 placeholder="twitter_media_harvest"
                 value="download"
@@ -2470,6 +2513,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -2546,7 +2590,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -2565,6 +2609,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -2654,6 +2699,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -2707,10 +2753,15 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-4"
@@ -2972,12 +3023,13 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_l_"
                 placeholder="twitter_media_harvest"
                 value="download"
@@ -2992,6 +3044,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -3068,7 +3121,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -3087,6 +3140,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -3175,6 +3229,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -3228,10 +3283,15 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <div
                 class="css-l4dkwv"
               >
-                tweetUser-1145141919810-02.jpg
+                <bdi
+                  dir="ltr"
+                >
+                  tweetUser-1145141919810-02.jpg
+                </bdi>
               </div>
               <div
-                class="css-98ydye"
+                class="css-lecq8k"
+                dir="ltr"
               >
                 <span
                   aria-describedby="DndDescribedBy-4"
@@ -3493,15 +3553,16 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
               <p
                 class="chakra-text css-qljqz"
               >
-                Create sub-directory under the default download directory. Sub-directory can be seperated with "/".
+                Create sub-directory under the default download directory. Sub-directory can be separated with "/".
               </p>
                
               <input
                 class="chakra-input css-0"
                 data-testid="subDirectory-input"
+                dir="ltr"
                 id="field-_r_l_"
                 placeholder="twitter_media_harvest"
-                value="downloada-valid-dira-valid-dir"
+                value="a-valid-dir"
               />
             </div>
             <div
@@ -3513,6 +3574,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="true"
                   aria-disabled="false"
                   aria-invalid="false"
                   checked=""
@@ -3589,7 +3651,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                     class="chakra-select__icon"
                     focusable="false"
                     role="presentation"
-                    style="width: 1em; height: 1em; color: currentColor;"
+                    style="width: 1em; height: 1em; color: currentcolor;"
                     viewBox="0 0 24 24"
                   >
                     <path
@@ -3608,6 +3670,7 @@ exports[`unit test for GeneralOptions component test user behavior in firefox th
                 data-testid="feature-switch"
               >
                 <input
+                  aria-checked="false"
                   aria-disabled="false"
                   aria-invalid="false"
                   class="chakra-switch__input"
@@ -3657,10 +3720,15 @@ exports[`unit test for TokenPanel component can drag & drop sortable token 1`] =
   <div
     class="css-l4dkwv"
   >
-    preview filename
+    <bdi
+      dir="ltr"
+    >
+      preview filename
+    </bdi>
   </div>
   <div
-    class="css-98ydye"
+    class="css-lecq8k"
+    dir="ltr"
   >
     <span
       aria-describedby="DndDescribedBy-0"
@@ -3839,10 +3907,15 @@ exports[`unit test for TokenPanel component can toggle token: after-enable 1`] =
   <div
     class="css-l4dkwv"
   >
-    preview filename
+    <bdi
+      dir="ltr"
+    >
+      preview filename
+    </bdi>
   </div>
   <div
-    class="css-98ydye"
+    class="css-lecq8k"
+    dir="ltr"
   >
     <span
       aria-describedby="DndDescribedBy-1"
@@ -4021,10 +4094,15 @@ exports[`unit test for TokenPanel component can toggle token: before-toggle 1`] 
   <div
     class="css-l4dkwv"
   >
-    preview filename
+    <bdi
+      dir="ltr"
+    >
+      preview filename
+    </bdi>
   </div>
   <div
-    class="css-98ydye"
+    class="css-lecq8k"
+    dir="ltr"
   >
     <span
       aria-describedby="DndDescribedBy-1"
@@ -4203,10 +4281,15 @@ exports[`unit test for TokenPanel component can toggle token: before-toggle 2`] 
   <div
     class="css-l4dkwv"
   >
-    preview filename
+    <bdi
+      dir="ltr"
+    >
+      preview filename
+    </bdi>
   </div>
   <div
-    class="css-98ydye"
+    class="css-lecq8k"
+    dir="ltr"
   >
     <span
       aria-describedby="DndDescribedBy-1"

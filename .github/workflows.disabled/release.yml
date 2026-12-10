@@ -1,11 +1,12 @@
 name: Release
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: false
-
 on:
-  create:
+  workflow_call:
+    inputs:
+      version-tag:
+        description: 'The version tag to release (e.g. v1.2.3)'
+        required: true
+        type: string
   push:
     tags:
       - 'v[0-9]+.[0-9]+.[0-9]+' # Matches semantic version tags like v1.2.3
@@ -23,27 +24,14 @@ jobs:
       version: ${{ steps.target-version.outputs.version }}
       version-tag: ${{ steps.target-version.outputs.version-tag }}
       changelog: ${{ steps.changelog.outputs.release }}
-      should-release: ${{ steps.validate-tag.outputs.should-release }}
 
     steps:
-      - name: Validate semantic version tag
-        id: validate-tag
-        run: |
-          if [[ "${{ github.ref_type }}" == "tag" ]] && [[ "${{ github.ref_name }}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-            echo "should-release=true" >> $GITHUB_OUTPUT
-            echo "Valid semantic version tag: ${{ github.ref_name }}"
-          else
-            echo "should-release=false" >> $GITHUB_OUTPUT
-            echo "Not a semantic version tag, skipping release"
-          fi
-
       - uses: actions/checkout@v5
-        if: steps.validate-tag.outputs.should-release == 'true'
         with:
           fetch-depth: 0
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Setup git
-        if: steps.validate-tag.outputs.should-release == 'true'
         id: setup-git
         uses: ./.github/actions/setup-git-as-bot
         with:
@@ -51,19 +39,16 @@ jobs:
           app-private-key: ${{ secrets.MH_BOT_APP_PRIVATE_KEY }}
 
       - name: Enable corepack
-        if: steps.validate-tag.outputs.should-release == 'true'
         run: corepack enable
 
       - name: Setup Node.js
-        if: steps.validate-tag.outputs.should-release == 'true'
         uses: actions/setup-node@v4.4.0
         with:
-          node-version: '22.x'
+          node-version: '26.x'
           cache: 'yarn'
           cache-dependency-path: '**/yarn.lock' # Cache all workspaces' yarn.lock
 
       - name: Install Dependencies
-        if: steps.validate-tag.outputs.should-release == 'true'
         run: yarn install --immutable
 
       - name: Check env file
@@ -76,14 +61,13 @@ jobs:
           fi
 
       - name: Run Tests
-        if: steps.validate-tag.outputs.should-release == 'true'
         run: |
           yarn lint
+          yarn test:eslint-rules
           yarn ci:all
           yarn check:all
 
       - name: Confirm version
-        if: steps.validate-tag.outputs.should-release == 'true'
         id: target-version
         shell: bash
         run: |
@@ -92,7 +76,6 @@ jobs:
           echo "version-tag=v$VERSION" >> $GITHUB_OUTPUT
 
       - name: Extract Changelog
-        if: steps.validate-tag.outputs.should-release == 'true'
         id: changelog
         uses: zogot/kacl-parser@1.0.0
         with:
@@ -101,15 +84,16 @@ jobs:
   build:
     name: Build (${{matrix.browser}})
     needs: release-metadata
-    if: needs.release-metadata.outputs.should-release == 'true'
     runs-on: ubuntu-latest
     environment: release
     strategy:
       matrix:
-        node-version: [22.x]
+        node-version: [26.x]
         browser: [chrome, edge, firefox]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
@@ -143,6 +127,8 @@ jobs:
             yarn build:firefox:all:self-sign
           fi
 
+          yarn check:bundle
+
       - name: Archive Artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -157,7 +143,6 @@ jobs:
     name: Create Github Release
     environment: release
     runs-on: ubuntu-latest
-    if: needs.release-metadata.outputs.should-release == 'true'
     needs:
       - release-metadata
       - build
@@ -166,6 +151,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Download All Artifacts
         id: artifact
@@ -182,7 +169,14 @@ jobs:
           name: 'XtoGIF ${{ needs.release-metadata.outputs.version-tag }}'
           artifacts: ${{ format('{0}/dist/*.zip,{0}/dist/*.xpi', steps.artifact.outputs.download-path) }}
           token: ${{ secrets.GITHUB_TOKEN }}
-          body: ${{ needs.release-metadata.outputs.changelog }}
+          body: |
+            ${{ needs.release-metadata.outputs.changelog }}
+
+            ---
+
+            > [!IMPORTANT]
+            > **Firefox users:** Download the `.xpi` file from the assets below to install the extension.
+            > Once installed, it updates automatically — you don't need to download it again for future releases.
           tag: ${{ needs.release-metadata.outputs.version-tag }}
 
       - name: Rollback Release
@@ -198,7 +192,6 @@ jobs:
     name: Create Sentry Release
     environment: release
     runs-on: ubuntu-latest
-    if: needs.release-metadata.outputs.should-release == 'true'
     needs:
       - release-metadata
       - build
@@ -209,11 +202,13 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4.4.0
         with:
-          node-version: '22.x'
+          node-version: '26.x'
 
       - name: Make release name
         id: release-name
@@ -243,7 +238,6 @@ jobs:
     name: Release to Chrome Web Store
     environment: release
     runs-on: ubuntu-latest
-    if: needs.release-metadata.outputs.should-release == 'true'
     needs:
       - release-metadata
       - build
@@ -252,6 +246,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Download Artifact
         id: download-artifact
@@ -278,7 +274,6 @@ jobs:
     name: XPI Release
     runs-on: ubuntu-latest
     environment: release
-    if: needs.release-metadata.outputs.should-release == 'true'
     needs:
       - release-metadata
       - build
@@ -290,11 +285,13 @@ jobs:
 
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22.x'
+          node-version: '26.x'
           cache: 'yarn'
           cache-dependency-path: '**/yarn.lock' # Cache all workspaces' yarn.lock
 
@@ -325,13 +322,20 @@ jobs:
           asset_name: ${{ env.XPI_NAME }}
           release_id: ${{ needs.github-release.outputs.release-id }}
 
+      - name: Read Firefox min version from manifest
+        id: gecko-min
+        run: |
+          version=$(node -p "require(require('path').resolve(process.argv[1])).browser_specific_settings.gecko.strict_min_version" \
+            "${{ steps.artifact.outputs.download-path }}/build/firefox-signed/manifest.json")
+          echo "version=$version" >> $GITHUB_OUTPUT
+
       - name: Create Gecko Release
         uses: ./.github/actions/create-gecko-release
         with:
           id: ${{ vars.FF_ADDON_ID_SELF_SIGN }}
           version: ${{ needs.release-metadata.outputs.version }}
           url: ${{ steps.upload-xpi.outputs.browser_download_url }}
-          min-browser-version: '111.0' # TODO: This should be parsed from browserlist config
+          min-browser-version: ${{ steps.gecko-min.outputs.version }}
           endpoint: ${{ secrets.GECKO_RELEASE_ENDPOINT }}
           api-key: ${{ secrets.RELEASE_API_KEY }}
 
@@ -339,7 +343,6 @@ jobs:
     name: Release to Edge Add-ons Store
     runs-on: ubuntu-latest
     environment: release
-    if: needs.release-metadata.outputs.should-release == 'true'
     needs:
       - release-metadata
       - build
@@ -348,6 +351,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version-tag || github.ref }}
 
       - name: Download Artifact
         id: download-artifact

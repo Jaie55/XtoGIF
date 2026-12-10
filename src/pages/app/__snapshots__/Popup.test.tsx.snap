@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`unit test for Popup app component can render properly 1`] = `
 <div>
@@ -68,13 +68,14 @@ exports[`unit test for Popup app component can render properly 1`] = `
           data-testid="feature-switch-label"
           for="_r_0_"
         >
-          Translated&lt;popup_Auto-reveal sensitive&gt;
+          Translated&lt;popup_Auto-Reveal NSFW&gt;
         </label>
         <label
           class="chakra-switch css-7knp5j"
           data-testid="feature-switch"
         >
           <input
+            aria-checked="false"
             class="chakra-switch__input"
             id="_r_0_"
             style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; width: 1px; margin: -1px; padding: 0px; overflow: hidden; white-space: nowrap; position: absolute;"
@@ -105,6 +106,7 @@ exports[`unit test for Popup app component can render properly 1`] = `
           data-testid="feature-switch"
         >
           <input
+            aria-checked="false"
             class="chakra-switch__input"
             id="_r_1_"
             style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; width: 1px; margin: -1px; padding: 0px; overflow: hidden; white-space: nowrap; position: absolute;"
@@ -130,7 +132,7 @@ exports[`unit test for Popup app component can render properly 1`] = `
         <a
           class="chakra-link css-0"
           data-testid="reaction-rate"
-          href="https://chrome.google.com/webstore/detail/hpcgabhdlnapolkkjpejieegfpehfdok"
+          href="https://chrome.google.com/webstore/detail/hpcgabhdlnapolkkjpejieegfpehfdok?utm_source=popup&utm_medium=extension&utm_content=rate-btn"
           target="_blank"
         >
           <div

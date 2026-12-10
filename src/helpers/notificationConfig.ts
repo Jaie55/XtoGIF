@@ -248,6 +248,6 @@ export class SolutionQuotaWarningNotificationConfig {
 }
 
 const buildNotificationButtons = (
-  buttons: [number, chrome.notifications.ButtonOptions][]
-): chrome.notifications.ButtonOptions[] =>
-  buttons.sort((a, b) => a[0] - b[0]).map(([, button]) => button)
+  buttons: [number, chrome.notifications.NotificationButton][]
+): chrome.notifications.NotificationButton[] =>
+  buttons.toSorted((a, b) => a[0] - b[0]).map(([, button]) => button)

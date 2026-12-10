@@ -1,21 +1,20 @@
 export default function (api) {
-  api.cache(true)
+  const isDev = api.env('development')
 
   return {
     presets: [
-      [
-        '@babel/preset-env',
-        {
-          useBuiltIns: 'usage',
-          corejs: { version: '3.39', proposals: true },
-        },
-      ],
+      ['@babel/preset-env'],
       [
         '@babel/preset-react',
         {
           runtime: 'automatic',
+          development: isDev,
         },
       ],
+    ],
+    plugins: [
+      'babel-plugin-react-compiler', // must run first
+      ['polyfill-corejs3', { method: 'usage-global', version: '3.48' }],
     ],
   }
 }
