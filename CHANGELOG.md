@@ -7,11 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Nothing yet.
+
+## [1.0.3] - 2026-12-10
+
+### Added
+
+- Sync with upstream Media Harvest 4.5.13, including support for X's new frontend, downloads while browsing X without logging in, and the Arabic, Indonesian, Vietnamese and European Portuguese translations.
+- Add right-to-left layout for Arabic and improve the download button placement in X's new media viewer and timelines.
+
+### Changed
+
+- Require Chrome or Edge 120 or later, matching upstream.
+- Keep XtoGIF's telemetry-free operation and MP4-to-GIF transcoding for animated GIF posts.
+
 ### Fixed
 
-- Fix downloads of tweets that are not cached yet failing on Firefox when First-Party Isolation is enabled.
-- Fix downloads getting stuck without any response when the browser blocks the extension from reading x.com cookies, such as when site access is restricted on Chrome or Edge. The download now fails with a notification instead.
-- Fix the tweet data cache not being cleared on extension update once it grew large, so it no longer keeps growing (introduced in v4.4.2).
+- Fix download buttons not appearing after X's latest page update.
+- Fix download buttons getting stuck loading when the extension fails to respond, so downloads can be retried.
+- Fix animated GIF tweets not being read from the tweet cache.
+- Fix Firefox downloads failing when First-Party Isolation is enabled, and when the browser blocks access to x.com cookies.
+- Fix the tweet cache growing without limit by evicting expired entries.
 
 ### Security
 

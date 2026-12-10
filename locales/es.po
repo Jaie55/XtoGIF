@@ -1,7 +1,7 @@
-﻿msgid ""
+msgid ""
 msgstr ""
-"Project-Id-Version: twitter-media-harvest (4.5.13)\n"
-"POT-Creation-Date: 2026-11-29 17:52+0800\n"
+"Project-Id-Version: x-to-gif (1.0.3)\n"
+"POT-Creation-Date: 2026-12-10 11:28+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -19,12 +19,12 @@ msgctxt "app"
 msgid "appName"
 msgstr "XtoGIF"
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:452
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:448
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "{{count}} conflicted extension(s) detected."
 msgstr "Se detectaron {{count}} extensiones en conflicto."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:475
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:471
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid ""
 "A conflict was detected, but the extension causing it could not be "
@@ -33,54 +33,54 @@ msgstr ""
 "Se detectó un conflicto, pero no se pudo identificar la extensión que lo "
 "causa."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:524
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:520
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "All conflicted extensions have been disabled."
 msgstr "Todas las extensiones en conflicto han sido desactivadas."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:417
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:413
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is aborted."
 msgstr "Diagnóstico abortado."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:366
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:362
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is running..."
 msgstr "Diagnóstico en curso..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:505
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:501
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Disabling conflicted extensions..."
 msgstr "Desactivando extensiones en conflicto..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:532
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:528
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to disable conflicted extensions."
 msgstr "No se pudieron desactivar las extensiones en conflicto."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:351
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:347
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to list installed extensions."
 msgstr "No se pudo obtener la lista de extensiones instaladas."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:384
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:464
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:380
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:460
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "No conflicted extensions found."
 msgstr "No se encontraron extensiones en conflicto."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:324
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:320
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Requesting management permission..."
 msgstr "Solicitando permiso de gestión..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:335
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:492
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:331
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:488
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Required permission (management) was not granted."
 msgstr "No se concedió el permiso requerido (gestión)."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:316
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:312
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Scan completed."
 msgstr "Escaneo completado."
@@ -201,32 +201,32 @@ msgctxt "notification:tweetFetch"
 msgid "Your login session might be expired, please refresh the session."
 msgstr "Tu sesión puede haber expirado; por favor, actualiza la sesión."
 
-#: src/pages/components/About.tsx:84
+#: src/pages/components/About.tsx:83
 msgctxt "options:about"
 msgid "Changelog"
 msgstr "Registro de cambios"
 
-#: src/pages/components/About.tsx:137
+#: src/pages/components/About.tsx:130
 msgctxt "options:about"
 msgid "Clean Cache"
 msgstr "Limpiar caché"
 
-#: src/pages/components/About.tsx:72
+#: src/pages/components/About.tsx:71
 msgctxt "options:about"
 msgid "Official website"
 msgstr "Sitio web oficial"
 
-#: src/pages/components/About.tsx:76
+#: src/pages/components/About.tsx:75
 msgctxt "options:about"
 msgid "Privacy policy"
 msgstr "Política de privacidad"
 
-#: src/pages/components/About.tsx:80
+#: src/pages/components/About.tsx:79
 msgctxt "options:about"
 msgid "Report issues"
 msgstr "Reportar problemas"
 
-#: src/pages/components/About.tsx:42
+#: src/pages/components/About.tsx:41
 msgctxt "options:about"
 msgid "Version"
 msgstr "Versión"
@@ -702,5 +702,3 @@ msgstr "Reportar problemas"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "Miniatura de vídeo"
-
-

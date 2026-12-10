@@ -7,6 +7,7 @@ import { Tweet } from '#domain/valueObjects/tweet'
 import { TweetMedia } from '#domain/valueObjects/tweetMedia'
 import { stubCacheStorage } from '#mocks/cacheStorage'
 import { generateTweet } from '#utils/test/tweet'
+import { generateTweetUser } from '#utils/test/tweetUser'
 import { TweetResponseCache } from './tweetResponseCache'
 
 const CACHE_TIME = 86400 // 24 hours, in seconds
@@ -256,5 +257,39 @@ describe('TweetResponseCache.evictExpired', () => {
 
     const keys = await fakeCache.keys()
     expect(keys).toHaveLength(0)
+  })
+})
+
+describe('TweetResponseCache.get', () => {
+  it('reads an animated gif video from cache', async () => {
+    const fakeCache = new FakeCache()
+    const cache = new TestableTweetResponseCache(fakeCache)
+    const tweet = new Tweet({
+      id: '1',
+      createdAt: new Date(),
+      hashtags: [],
+      content: 'gif',
+      user: generateTweetUser(),
+      images: [],
+      videos: [
+        new TweetMedia({
+          index: 0,
+          type: 'animated_gif',
+          url: 'https://video.twimg.com/tweet_video/example.mp4',
+        }),
+      ],
+    })
+
+    await fakeCache.put(
+      new Request('http://mediaharvest.local/tweets/1'),
+      new Response(JSON.stringify(tweet), {
+        headers: { Date: new Date().toUTCString() },
+      })
+    )
+
+    const { value, error } = await cache.get('1')
+
+    expect(error).toBeUndefined()
+    expect(value?.videos[0].isAnimatedGif).toBe(true)
   })
 })

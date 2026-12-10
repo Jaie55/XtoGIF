@@ -25,7 +25,7 @@ function buildPalette(frames, maxColors) {
 }
 
 function medianCut(pixels, maxColors) {
-  let buckets = [pixels];
+  const buckets = [pixels];
   while (buckets.length < maxColors) {
     let splitAt = -1;
     let maxSpread = -1;

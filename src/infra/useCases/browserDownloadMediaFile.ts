@@ -86,8 +86,12 @@ export class BrowserDownloadMediaFile implements DownloadMediaFileUseCase {
     )
   }
 
-  private async normalizeGifConfig(config: DownloadConfig): Promise<DownloadConfig> {
-    const { url, filename, saveAs, conflictAction } = config.mapBy(props => props)
+  private async normalizeGifConfig(
+    config: DownloadConfig
+  ): Promise<DownloadConfig> {
+    const { url, filename, saveAs, conflictAction } = config.mapBy(
+      props => props
+    )
     if (!this.shouldConvertToGif(url, filename)) {
       return config
     }
@@ -127,7 +131,7 @@ async function convertMp4ToGifDataUrl(
 }
 
 async function ensureOffscreenDocument(): Promise<void> {
-  const offscreenApi = (chrome as any).offscreen
+  const offscreenApi = chrome.offscreen as typeof chrome.offscreen | undefined
   if (!offscreenApi) {
     throw new Error('Offscreen API is not available in this browser')
   }

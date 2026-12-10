@@ -1,7 +1,7 @@
-﻿msgid ""
+msgid ""
 msgstr ""
-"Project-Id-Version: twitter-media-harvest (4.5.13)\n"
-"POT-Creation-Date: 2026-11-29 17:52+0800\n"
+"Project-Id-Version: x-to-gif (1.0.3)\n"
+"POT-Creation-Date: 2026-12-10 11:28+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -19,66 +19,66 @@ msgctxt "app"
 msgid "appName"
 msgstr "XtoGIF"
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:452
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:448
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "{{count}} conflicted extension(s) detected."
 msgstr "{{count}}개의 충돌하는 확장 프로그램이 감지되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:475
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:471
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid ""
 "A conflict was detected, but the extension causing it could not be "
 "identified."
 msgstr "충돌이 감지되었지만 원인이 되는 확장 프로그램을 확인하지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:524
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:520
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "All conflicted extensions have been disabled."
 msgstr "충돌하는 모든 확장 프로그램이 비활성화되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:417
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:413
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is aborted."
 msgstr "진단이 중단되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:366
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:362
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is running..."
 msgstr "진단 실행 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:505
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:501
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Disabling conflicted extensions..."
 msgstr "충돌하는 확장 프로그램을 비활성화하는 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:532
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:528
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to disable conflicted extensions."
 msgstr "충돌하는 확장 프로그램을 비활성화하지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:351
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:347
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to list installed extensions."
 msgstr "설치된 확장 프로그램 목록을 가져오지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:384
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:464
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:380
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:460
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "No conflicted extensions found."
 msgstr "충돌하는 확장 프로그램이 없습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:324
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:320
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Requesting management permission..."
 msgstr "관리 권한을 요청하는 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:335
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:492
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:331
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:488
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Required permission (management) was not granted."
 msgstr "필요한 권한(관리)이 부여되지 않았습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:316
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:312
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Scan completed."
 msgstr "스캔이 완료되었습니다."
@@ -195,32 +195,32 @@ msgctxt "notification:tweetFetch"
 msgid "Your login session might be expired, please refresh the session."
 msgstr "로그인 세션이 만료되었을 수 있습니다. 페이지를 새로고침해주세요."
 
-#: src/pages/components/About.tsx:84
+#: src/pages/components/About.tsx:83
 msgctxt "options:about"
 msgid "Changelog"
 msgstr "변경 기록"
 
-#: src/pages/components/About.tsx:137
+#: src/pages/components/About.tsx:130
 msgctxt "options:about"
 msgid "Clean Cache"
 msgstr "캐시 삭제"
 
-#: src/pages/components/About.tsx:72
+#: src/pages/components/About.tsx:71
 msgctxt "options:about"
 msgid "Official website"
 msgstr "공식 웹사이트"
 
-#: src/pages/components/About.tsx:76
+#: src/pages/components/About.tsx:75
 msgctxt "options:about"
 msgid "Privacy policy"
 msgstr "개인정보 보호정책"
 
-#: src/pages/components/About.tsx:80
+#: src/pages/components/About.tsx:79
 msgctxt "options:about"
 msgid "Report issues"
 msgstr "문제 보고"
 
-#: src/pages/components/About.tsx:42
+#: src/pages/components/About.tsx:41
 msgctxt "options:about"
 msgid "Version"
 msgstr "버전"
@@ -680,5 +680,3 @@ msgstr "문제 보고"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "비디오 썸네일"
-
-

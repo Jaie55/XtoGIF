@@ -175,19 +175,18 @@ export default (env, argv) => {
                   if (isSelfSign) {
                     manifest = appendFirefoxSpecificManifestAttributes(
                       manifest,
-                      'mediaharvest@mediaharvest.app',
-                      'https://release.mediaharvest.app/gecko/update.json'
+                      'xtogif@jaie55'
                     )
                   } else {
                     manifest = appendFirefoxSpecificManifestAttributes(
                       manifest,
-                      'mediaharvest@addons.mozilla.org'
+                      'xtogif@addons.mozilla.org'
                     )
                   }
                 } else {
                   manifest = appendFirefoxSpecificManifestAttributes(
                     manifest,
-                    'mediaharvest@development'
+                    'xtogif@development'
                   )
                 }
               }

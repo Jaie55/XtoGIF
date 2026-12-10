@@ -1,6 +1,7 @@
 import { Tweet } from '#domain/valueObjects/tweet'
 import { TweetMedia } from '#domain/valueObjects/tweetMedia'
 import { TweetMediaFile } from '#domain/valueObjects/tweetMediaFile'
+import { setChromium, setFirefox } from '#utils/test/global'
 import { generateTweetUser } from '#utils/test/tweetUser'
 import {
   tweetToAvailableTweetMediaFiles,
@@ -165,5 +166,36 @@ describe('unit test for tweet to tweet media files factory', () => {
     ]
 
     expect(tweetMediaFiles).toStrictEqual(expectedFiles)
+  })
+})
+
+describe('animated gif media', () => {
+  afterEach(() => setChromium())
+
+  it.each([
+    ['Chromium converts it to GIF', setChromium, '.gif'],
+    ['Firefox keeps the video source', setFirefox, '.mp4'],
+  ])('%s', (_, setBrowser, expectedExt) => {
+    setBrowser()
+    const tweet = new Tweet({
+      content: '',
+      id: '1145141919810',
+      user: generateTweetUser(),
+      createdAt: new Date(2222, 2, 2),
+      hashtags: [],
+      images: [],
+      videos: [
+        new TweetMedia({
+          index: 0,
+          type: 'animated_gif',
+          url: 'https://foo.bar/hash.mp4',
+        }),
+      ],
+    })
+
+    const [file] = tweetToTweetMediaFiles(tweet)
+
+    expect(file.mapBy(props => props.type)).toBe('gif')
+    expect(file.mapBy(props => props.ext)).toBe(expectedExt)
   })
 })

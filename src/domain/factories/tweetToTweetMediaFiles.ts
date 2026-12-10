@@ -37,7 +37,8 @@ const mediaFromTweetToTweetMediaFile = (
   return tweetMedia => {
     const pathInfo = mediaToParsedPath(tweetMedia)
     const mediaType = mediaToTweetMediaType(tweetMedia)
-    const mediaExt = mediaType === 'gif' ? '.gif' : pathInfo.ext
+    // GIF transcoding needs the Chromium offscreen API; other browsers keep the video source.
+    const mediaExt = mediaType === 'gif' && __CHROMIUM__ ? '.gif' : pathInfo.ext
 
     return new TweetMediaFile({
       tweetId: tweetId,

@@ -41,7 +41,8 @@ Browser.runtime.onMessage.addListener((message, sender, sendResponse) => {
     'target' in message &&
     (message as { target?: unknown }).target === 'mh-offscreen-gif'
   ) {
-    return
+    // Leave the response channel to the offscreen document.
+    return true
   }
 
   messageRouter.handle({ message, sender, response: sendResponse })
