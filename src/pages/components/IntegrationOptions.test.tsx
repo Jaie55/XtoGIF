@@ -39,7 +39,7 @@ describe('unit test for IntegrationOptions component', () => {
   })
 
   it.each(['chrome', 'edge'])(
-    'tags aria2 explorer link as media-harvest traffic on %s',
+    'tags aria2 explorer link as xtogif traffic on %s',
     target => {
       Object.assign(global, { __BROWSER__: target })
 
@@ -54,7 +54,7 @@ describe('unit test for IntegrationOptions component', () => {
         'href'
       )
       expect(new URL(href!).search).toBe(
-        '?utm_source=media-harvest&utm_medium=extension&utm_content=integration-link'
+        '?utm_source=xtogif&utm_medium=extension&utm_content=integration-link'
       )
 
       unmount()

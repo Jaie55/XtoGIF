@@ -4,14 +4,12 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/.
  */
 import { getText as i18n } from '#libs/i18n'
-import useDrinkIcon from '#pages/hooks/useDrinkIcon'
 import Links, { UtmContent, UtmSource, withUtm } from '#pages/links'
 import { StarIcon } from '@chakra-ui/icons'
-import { Box, Button, HStack, Icon, Link, Text } from '@chakra-ui/react'
+import { Box, Button, HStack, Link, Text } from '@chakra-ui/react'
 import React from 'react'
 
 const FootBar = () => {
-  const drinkIcon = useDrinkIcon()
   return (
     <Box
       position={'sticky'}
@@ -22,9 +20,7 @@ const FootBar = () => {
       bg={'brand.blue'}
     >
       <HStack justify={'center'} spacing={[4, 4, 4, 8]}>
-        <Text>
-          {i18n('Do you like Media Harvest?', 'options:footBar:text')}
-        </Text>
+        <Text>{i18n('Do you like XtoGIF?', 'options:footBar:text')}</Text>
         <Link
           href={withUtm(Links.store, UtmSource.Options, UtmContent.RateButton)}
           _hover={{ textDecoration: 'none' }}
@@ -37,25 +33,6 @@ const FootBar = () => {
             data-testid="rate-button"
           >
             {i18n('Rate it', 'options:footBar:button')}
-          </Button>
-        </Link>
-        <Text>{i18n('or', 'options:footBar:text')}</Text>
-        <Link
-          href={withUtm(
-            Links.koFi,
-            UtmSource.Options,
-            UtmContent.SupportButton
-          )}
-          _hover={{ textDecoration: 'none' }}
-          isExternal
-        >
-          <Button
-            colorScheme={'brand.pink'}
-            color={'white'}
-            rightIcon={<Icon as={drinkIcon} />}
-            data-testid="coffee-button"
-          >
-            {i18n('Buy me a coffee', 'options:footBar:button')}
           </Button>
         </Link>
       </HStack>

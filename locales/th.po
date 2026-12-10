@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: x-to-gif (1.0.3)\n"
-"POT-Creation-Date: 2026-12-10 11:28+0100\n"
+"Project-Id-Version: x-to-gif (1.0.6)\n"
+"POT-Creation-Date: 2026-12-10 14:06+0100\n"
 "PO-Revision-Date: 2026-03-07 00:00+0000\n"
-"Last-Translator: Media Harvest Translators <>\n"
+"Last-Translator: XtoGIF Translators <>\n"
 "Language-Team: Thai\n"
 "Language: th\n"
 "MIME-Version: 1.0\n"
@@ -14,7 +14,9 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one click."
+msgstr ""
+"XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one "
+"click."
 
 msgctxt "app"
 msgid "appName"
@@ -303,25 +305,15 @@ msgstr ""
 "เมื่อทวีตถูกตั้งค่าเป็นเนื้อหาละเอียดอ่อน "
 "ฟีเจอร์นี้จะแสดงเนื้อหาที่ซ่อนอยู่โดยอัตโนมัติ"
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "เลี้ยงชาไทยสักแก้ว"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "ให้คะแนน"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
-msgid "Do you like Media Harvest?"
-msgstr "คุณชอบ Media Harvest ไหม?"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "หรือ"
+msgid "Do you like XtoGIF?"
+msgstr "คุณชอบ XtoGIF ไหม?"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -663,22 +655,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "แสดง 18+ ออโต้"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "เลี้ยงชาไทยสักแก้ว!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "บันทึกการเปลี่ยนแปลง"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "ให้คะแนน"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "รายงานปัญหา"
@@ -687,3 +674,6 @@ msgstr "รายงานปัญหา"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "ภาพขนาดย่อวิดีโอ"
+
+msgid ""
+msgstr "เลี้ยงชาไทยสักแก้ว!"

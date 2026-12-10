@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: x-to-gif (1.0.3)\n"
-"POT-Creation-Date: 2026-12-10 11:28+0100\n"
+"Project-Id-Version: x-to-gif (1.0.6)\n"
+"POT-Creation-Date: 2026-12-10 14:06+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Elton Chou <plscd748@gmail.com>\n"
 "Language-Team: \n"
@@ -13,7 +13,9 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one click."
+msgstr ""
+"XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one "
+"click."
 
 msgctxt "app"
 msgid "appName"
@@ -298,25 +300,15 @@ msgid ""
 "blurred content automatically."
 msgstr "ツイートをセンシティブな内容として設定されている際、センシティブ内容を自動的に表示します。"
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "抹茶を一杯おごって"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "評価する"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
-msgid "Do you like Media Harvest?"
-msgstr "Media Harvest を気に入っていますか？"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "それとも"
+msgid "Do you like XtoGIF?"
+msgstr "XtoGIF を気に入っていますか？"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -658,22 +650,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "NSFW 自動表示"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "抹茶一杯おごって！"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "更新履歴"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "評価する"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "不具合を報告する"
@@ -682,3 +669,6 @@ msgstr "不具合を報告する"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "サムネイル"
+
+msgid ""
+msgstr "抹茶一杯おごって！"

@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: x-to-gif (1.0.3)\n"
-"POT-Creation-Date: 2026-12-10 11:28+0100\n"
+"Project-Id-Version: x-to-gif (1.0.6)\n"
+"POT-Creation-Date: 2026-12-10 14:06+0100\n"
 "PO-Revision-Date: 2026-03-07 00:00+0000\n"
-"Last-Translator: Media Harvest Team\n"
+"Last-Translator: XtoGIF Team\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -15,7 +15,9 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one click."
+msgstr ""
+"XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one "
+"click."
 
 msgctxt "app"
 msgid "appName"
@@ -312,25 +314,15 @@ msgstr ""
 "Gdy tweet jest oznaczony jako treść wrażliwa, ta funkcja może automatycznie "
 "pokazać rozmytą zawartość."
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "Postaw mi kompot"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "Oceń"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
-msgid "Do you like Media Harvest?"
-msgstr "Podoba Ci się Media Harvest?"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "lub"
+msgid "Do you like XtoGIF?"
+msgstr "Podoba Ci się XtoGIF?"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -680,22 +672,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "Pokazuj wrażliwe"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "Postaw mi kompot!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "Dziennik zmian"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "Oceń"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "Zgłoś błąd"
@@ -704,3 +691,6 @@ msgstr "Zgłoś błąd"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "Miniatura wideo"
+
+msgid ""
+msgstr "Postaw mi kompot!"

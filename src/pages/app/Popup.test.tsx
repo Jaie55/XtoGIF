@@ -66,19 +66,6 @@ describe('unit test for Popup app component', () => {
       new RegExp('changelog', 'i')
     )
 
-    const footerActionKofi = screen.getByTestId('footer-action-kofi')
-    await act(async () => {
-      await user.hover(footerActionKofi)
-      await user.click(footerActionKofi)
-    })
-    expect(tabs.create).toHaveBeenLastCalledWith({
-      active: true,
-      url: withUtm(Links.koFi, UtmSource.Popup, UtmContent.SupportButton),
-    })
-    expect(screen.getByTestId('footer-info')).toHaveTextContent(
-      new RegExp('coffee', 'i')
-    )
-
     const footerActionGithub = screen.getByTestId('footer-action-github')
     await act(async () => {
       await user.hover(footerActionGithub)

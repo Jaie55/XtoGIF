@@ -33,7 +33,7 @@ const Aria2Description = () => {
       <Link
         href={withUtm(
           Links.aria2Explorer,
-          UtmSource.MediaHarvest,
+          UtmSource.XtoGIF,
           UtmContent.IntegrationLink
         )}
         target="_blank"

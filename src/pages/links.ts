@@ -8,13 +8,13 @@ import Browser from 'webextension-polyfill'
 const getStoreLink = () => {
   switch (__BROWSER__) {
     case 'firefox':
-      return 'https://addons.mozilla.org/firefox/addon/media-harvest/'
+      return 'https://github.com/Jaie55/XtoGIF/releases/latest'
 
     case 'edge':
-      return 'https://microsoftedge.microsoft.com/addons/detail/mmijhjnobkeodfgoobnlmnpjllmlibkb'
+      return 'https://github.com/Jaie55/XtoGIF/releases/latest'
 
     default:
-      return 'https://chrome.google.com/webstore/detail/hpcgabhdlnapolkkjpejieegfpehfdok'
+      return 'https://chromewebstore.google.com/detail/kihblnafcpcfgfofhlifgeebnkkchihf'
   }
 }
 
@@ -32,7 +32,7 @@ export const enum UtmSource {
   Popup = 'popup',
   Options = 'options',
   /** For third-party destinations: tells them the traffic came from us. */
-  MediaHarvest = 'media-harvest',
+  XtoGIF = 'xtogif',
 }
 
 export const enum UtmContent {
@@ -55,17 +55,15 @@ export const withUtm = (
 }
 
 const Links = {
-  github: 'https://github.com/EltonChou/TwitterMediaHarvest',
-  koFi: 'https://ko-fi.com/eltonhy',
-  issues: 'https://github.com/EltonChou/TwitterMediaHarvest/issues',
+  github: 'https://github.com/Jaie55/XtoGIF',
+  issues: 'https://github.com/Jaie55/XtoGIF/issues',
   store: getStoreLink(),
   aria2Explorer: getAria2ExplorerLink(),
   changelog:
-    'https://github.com/EltonChou/TwitterMediaHarvest/blob/main/CHANGELOG.md#' +
+    'https://github.com/Jaie55/XtoGIF/blob/main/CHANGELOG.md#' +
     Browser.runtime.getManifest().version,
-  privacy:
-    'https://github.com/EltonChou/TwitterMediaHarvest/blob/main/PRIVACY_POLICY.md',
-  website: 'https://github.com/EltonChou/TwitterMediaHarvest',
+  privacy: 'https://github.com/Jaie55/XtoGIF/blob/main/PRIVACY_POLICY.md',
+  website: 'https://github.com/Jaie55/XtoGIF',
 }
 
 export default Links

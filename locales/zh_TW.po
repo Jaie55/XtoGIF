@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: x-to-gif (1.0.3)\n"
-"POT-Creation-Date: 2026-12-10 11:28+0100\n"
+"Project-Id-Version: x-to-gif (1.0.6)\n"
+"POT-Creation-Date: 2026-12-10 14:06+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Elton Chou <plscd748@gmail.com>\n"
 "Language-Team: \n"
@@ -13,7 +13,9 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one click."
+msgstr ""
+"XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one "
+"click."
 
 msgctxt "app"
 msgid "appName"
@@ -298,25 +300,15 @@ msgid ""
 "blurred content automatically."
 msgstr "當推特內容被標註為敏感內容時，自動顯示內容。"
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "請開發者喝杯珍奶"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "給評價"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
-msgid "Do you like Media Harvest?"
-msgstr "喜歡 Media Harvest 嗎？"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "或"
+msgid "Do you like XtoGIF?"
+msgstr "喜歡 XtoGIF 嗎？"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -656,22 +648,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "自動顯示敏感內容"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "請開發者喝杯珍奶！"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "更新日誌"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "給評價"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "回報錯誤"
@@ -680,3 +667,6 @@ msgstr "回報錯誤"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "影片縮圖"
+
+msgid ""
+msgstr "請開發者喝杯珍奶！"

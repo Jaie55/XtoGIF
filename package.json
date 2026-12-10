@@ -1,6 +1,6 @@
 {
   "name": "x-to-gif",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "type": "module",
   "description": "XtoGIF: Download media and GIFs from X (Twitter).",
   "engines": {

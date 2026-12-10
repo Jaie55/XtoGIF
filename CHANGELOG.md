@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 - Nothing yet.
 
+## [1.0.6] - 2026-12-10
+
+### Changed
+
+- Complete the XtoGIF branding in the interface: footer text, help links, notification labels and history export.
+- Remove the upstream donation links from the popup and options page.
+- Refresh the Open Graph image, store promotional tiles and screenshots with the new icon.
+
 ## [1.0.5] - 2026-12-10
 
 ### Changed

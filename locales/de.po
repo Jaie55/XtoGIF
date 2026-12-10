@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: x-to-gif (1.0.3)\n"
-"POT-Creation-Date: 2026-12-10 11:28+0100\n"
+"Project-Id-Version: x-to-gif (1.0.6)\n"
+"POT-Creation-Date: 2026-12-10 14:06+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -13,7 +13,9 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one click."
+msgstr ""
+"XtoGIF by Jaie55: download videos, images and GIFs from X (Twitter) in one "
+"click."
 
 msgctxt "app"
 msgid "appName"
@@ -314,25 +316,15 @@ msgstr ""
 "Wenn ein Tweet als sensibel markiert ist, kann diese Funktion den "
 "ausgeblendeten Inhalt automatisch anzeigen."
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "Gib mir ein Bier aus"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "Bewerten"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
-msgid "Do you like Media Harvest?"
-msgstr "Gefällt Ihnen Media Harvest?"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "oder"
+msgid "Do you like XtoGIF?"
+msgstr "Gefällt Ihnen XtoGIF?"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -684,22 +676,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "NSFW autom. anzeigen"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "Gib mir ein Bier aus!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "Änderungsprotokoll"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "Bewerten"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "Fehler melden"
@@ -708,3 +695,6 @@ msgstr "Fehler melden"
 msgctxt "popup"
 msgid "Video thumbnail"
 msgstr "Video-Vorschaubild"
+
+msgid ""
+msgstr "Gib mir ein Bier aus!"

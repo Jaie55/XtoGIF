@@ -473,7 +473,7 @@ const mediaTypeSelectTokenToMediaType: Factory<
 }
 
 const makePortableHistoryFilename = () => {
-  return `mediaharvest-history-${new Date().getTime()}.json`
+  return `xtogif-history-${new Date().getTime()}.json`
 }
 
 class PermissionDenied extends Error {
@@ -504,7 +504,7 @@ const requestHistoryFile = async (): AsyncResult<
       types: [
         {
           accept: { 'application/json': ['.json'] },
-          description: 'MediaHarvest download history file',
+          description: 'XtoGIF download history file',
         },
       ],
     })
