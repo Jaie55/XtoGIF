@@ -1,0 +1,24 @@
+Idioma: Türkçe (tr)
+
+Descripción corta (máx. 132 caracteres):
+X (Twitter) görsellerini, videolarını ve gerçek GIF'lerini tek tıkla indirin. Telemetri yok.
+
+Descripción detallada:
+XtoGIF, X (Twitter) üzerindeki görselleri, videoları ve GIF'leri tek tıkla orijinal kalitesinde indirir.
+
+Orijinal Media Harvest eklentisini temel alır ve tüm özelliklerini korur; iki önemli iyileştirme ekler:
+
+• Gerçek GIF'ler: X GIF'leri .mp4 yerine .gif dosyası olarak indirilir.
+• Telemetri yok: analiz, Sentry veya izleme yok. Hiçbir veri harici sunuculara gönderilmez.
+
+Öne çıkan özellikler:
+• Görselleri ve videoları orijinal kalitede indirme.
+• X GIF'lerini gerçek .gif dosyalarına dönüştürme.
+• Giriş yapmadan çalışır.
+• Yerel indirme geçmişi ve ayarlar.
+• Özelleştirilebilir dosya adları.
+• Hassas içeriği otomatik gösterme (isteğe bağlı).
+• İsteğe bağlı Aria2 Explorer entegrasyonu.
+• Üçüncü taraf hizmeti yok.
+
+XtoGIF, Media Harvest tabanlı özgür bir yazılımdır ve kendi sürüm döngüsüne sahiptir. Kaynak kodu GitHub'da mevcuttur.

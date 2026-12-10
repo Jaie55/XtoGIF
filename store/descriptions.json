@@ -1,0 +1,110 @@
+[
+  {
+    "code": "en",
+    "language": "English",
+    "short": "Download images, videos and real GIFs from X (Twitter) in one click. No telemetry.",
+    "detailed": "XtoGIF downloads images, videos and GIFs from X (Twitter) in one click, at their original quality.\n\nIt is based on the original Media Harvest extension and keeps all of its features, with two key improvements:\n\n• Real GIFs: X GIFs are downloaded as .gif files instead of .mp4.\n• No telemetry: no analytics, no Sentry and no tracking. No data is sent to external servers.\n\nMain features:\n• Download images and videos in original quality.\n• Convert X GIFs to real .gif files.\n• Works without signing in.\n• Local download history and settings.\n• Custom filename patterns.\n• Optional automatic reveal of sensitive content.\n• Optional Aria2 Explorer integration.\n• No third-party services.\n\nXtoGIF is free software based on Media Harvest, with its own release cycle. The source code is available on GitHub."
+  },
+  {
+    "code": "es",
+    "language": "Español",
+    "short": "Descarga imágenes, vídeos y GIF reales de X (Twitter) con un clic. Sin telemetría.",
+    "detailed": "XtoGIF descarga imágenes, vídeos y GIF de X (Twitter) con un solo clic, directamente en su calidad original.\n\nEstá basado en la extensión original Media Harvest y mantiene todas sus funciones, con dos mejoras clave:\n\n• GIF reales: los GIF de X se descargan como archivos .gif, no como .mp4.\n• Sin telemetría: no hay analíticas, ni Sentry, ni seguimiento. No se envía ningún dato a servidores externos.\n\nFunciones principales:\n• Descarga imágenes y vídeos en calidad original.\n• Convierte los GIF de X a .gif real.\n• Funciona sin iniciar sesión.\n• Historial de descargas y ajustes guardados localmente.\n• Nombres de archivo personalizables.\n• Revelado automático de contenido sensible (opcional).\n• Integración opcional con Aria2 Explorer.\n• Sin servicios de terceros.\n\nXtoGIF es software libre, basado en Media Harvest y publicado con su propio ciclo de actualizaciones. El código está disponible en GitHub."
+  },
+  {
+    "code": "de",
+    "language": "Deutsch",
+    "short": "Bilder, Videos und echte GIFs von X (Twitter) mit einem Klick herunterladen. Ohne Telemetrie.",
+    "detailed": "XtoGIF lädt Bilder, Videos und GIFs von X (Twitter) mit einem Klick in Originalqualität herunter.\n\nDie Erweiterung basiert auf dem ursprünglichen Media Harvest und behält alle Funktionen bei, mit zwei wichtigen Verbesserungen:\n\n• Echte GIFs: GIFs von X werden als .gif-Dateien statt als .mp4 heruntergeladen.\n• Keine Telemetrie: keine Analyse, kein Sentry und kein Tracking. Es werden keine Daten an externe Server gesendet.\n\nHauptfunktionen:\n• Bilder und Videos in Originalqualität herunterladen.\n• GIFs von X in echte .gif-Dateien umwandeln.\n• Funktioniert ohne Anmeldung.\n• Lokaler Download-Verlauf und lokale Einstellungen.\n• Anpassbare Dateinamen.\n• Optionales automatisches Anzeigen sensibler Inhalte.\n• Optionale Integration mit Aria2 Explorer.\n• Keine Dienste von Drittanbietern.\n\nXtoGIF ist freie Software auf Basis von Media Harvest und wird mit einem eigenen Veröffentlichungszyklus gepflegt. Der Quellcode ist auf GitHub verfügbar."
+  },
+  {
+    "code": "fr",
+    "language": "Français",
+    "short": "Téléchargez images, vidéos et vrais GIF depuis X (Twitter) en un clic. Sans télémétrie.",
+    "detailed": "XtoGIF télécharge les images, vidéos et GIF de X (Twitter) en un clic, dans leur qualité d'origine.\n\nL'extension est basée sur le projet original Media Harvest et conserve toutes ses fonctionnalités, avec deux améliorations clés :\n\n• De vrais GIF : les GIF de X sont téléchargés au format .gif et non .mp4.\n• Aucune télémétrie : pas d'analyse, pas de Sentry, pas de suivi. Aucune donnée n'est envoyée à des serveurs externes.\n\nFonctionnalités principales :\n• Téléchargement des images et vidéos en qualité d'origine.\n• Conversion des GIF de X en vrais fichiers .gif.\n• Fonctionne sans connexion.\n• Historique des téléchargements et réglages stockés localement.\n• Noms de fichiers personnalisables.\n• Révélation automatique du contenu sensible (facultatif).\n• Intégration facultative avec Aria2 Explorer.\n• Aucun service tiers.\n\nXtoGIF est un logiciel libre basé sur Media Harvest, avec son propre cycle de publication. Le code source est disponible sur GitHub."
+  },
+  {
+    "code": "it",
+    "language": "Italiano",
+    "short": "Scarica immagini, video e GIF reali da X (Twitter) con un clic. Senza telemetria.",
+    "detailed": "XtoGIF scarica immagini, video e GIF da X (Twitter) con un clic, alla qualità originale.\n\nÈ basato sull'estensione originale Media Harvest e mantiene tutte le sue funzioni, con due miglioramenti principali:\n\n• GIF reali: i GIF di X vengono scaricati come file .gif invece che .mp4.\n• Nessuna telemetria: nessuna analisi, nessun Sentry e nessun tracciamento. Nessun dato viene inviato a server esterni.\n\nFunzioni principali:\n• Scarica immagini e video in qualità originale.\n• Converte i GIF di X in veri file .gif.\n• Funziona senza effettuare l'accesso.\n• Cronologia dei download e impostazioni salvate localmente.\n• Nomi dei file personalizzabili.\n• Rivelazione automatica dei contenuti sensibili (opzionale).\n• Integrazione opzionale con Aria2 Explorer.\n• Nessun servizio di terze parti.\n\nXtoGIF è software libero basato su Media Harvest, con un proprio ciclo di rilascio. Il codice sorgente è disponibile su GitHub."
+  },
+  {
+    "code": "pt_BR",
+    "language": "Português (Brasil)",
+    "short": "Baixe imagens, vídeos e GIFs reais do X (Twitter) com um clique. Sem telemetria.",
+    "detailed": "O XtoGIF baixa imagens, vídeos e GIFs do X (Twitter) com um clique, na qualidade original.\n\nEle é baseado na extensão original Media Harvest e mantém todos os seus recursos, com duas melhorias principais:\n\n• GIFs reais: os GIFs do X são baixados como arquivos .gif em vez de .mp4.\n• Sem telemetria: sem análises, sem Sentry e sem rastreamento. Nenhum dado é enviado a servidores externos.\n\nRecursos principais:\n• Baixe imagens e vídeos na qualidade original.\n• Converta GIFs do X em arquivos .gif reais.\n• Funciona sem fazer login.\n• Histórico de downloads e configurações salvos localmente.\n• Nomes de arquivo personalizáveis.\n• Revelação automática de conteúdo sensível (opcional).\n• Integração opcional com o Aria2 Explorer.\n• Nenhum serviço de terceiros.\n\nO XtoGIF é software livre baseado no Media Harvest, com seu próprio ciclo de lançamentos. O código-fonte está disponível no GitHub."
+  },
+  {
+    "code": "pt_PT",
+    "language": "Português (Portugal)",
+    "short": "Descarregue imagens, vídeos e GIF reais do X (Twitter) num clique. Sem telemetria.",
+    "detailed": "O XtoGIF descarrega imagens, vídeos e GIF do X (Twitter) num clique, na qualidade original.\n\nÉ baseado na extensão original Media Harvest e mantém todas as suas funcionalidades, com duas melhorias principais:\n\n• GIF reais: os GIF do X são descarregados como ficheiros .gif em vez de .mp4.\n• Sem telemetria: sem análises, sem Sentry e sem rastreamento. Nenhum dado é enviado para servidores externos.\n\nFuncionalidades principais:\n• Descarregue imagens e vídeos na qualidade original.\n• Converta GIF do X em ficheiros .gif reais.\n• Funciona sem iniciar sessão.\n• Histórico de descargas e definições guardados localmente.\n• Nomes de ficheiro personalizáveis.\n• Revelação automática de conteúdo sensível (opcional).\n• Integração opcional com o Aria2 Explorer.\n• Nenhum serviço de terceiros.\n\nO XtoGIF é software livre baseado no Media Harvest, com o seu próprio ciclo de lançamentos. O código-fonte está disponível no GitHub."
+  },
+  {
+    "code": "ru",
+    "language": "Русский",
+    "short": "Скачивайте изображения, видео и настоящие GIF из X (Twitter) в один клик. Без телеметрии.",
+    "detailed": "XtoGIF скачивает изображения, видео и GIF из X (Twitter) в один клик в исходном качестве.\n\nРасширение основано на оригинальном Media Harvest и сохраняет все его функции, но добавляет два ключевых улучшения:\n\n• Настоящие GIF: GIF из X скачиваются как файлы .gif, а не .mp4.\n• Без телеметрии: никакой аналитики, Sentry и отслеживания. Данные не отправляются на внешние серверы.\n\nОсновные возможности:\n• Скачивание изображений и видео в исходном качестве.\n• Преобразование GIF из X в настоящие файлы .gif.\n• Работает без входа в аккаунт.\n• История загрузок и настройки хранятся локально.\n• Настраиваемые шаблоны имён файлов.\n• Автоматическое раскрытие деликатного контента (опционально).\n• Необязательная интеграция с Aria2 Explorer.\n• Без сторонних сервисов.\n\nXtoGIF — свободное ПО на основе Media Harvest со своим циклом выпусков. Исходный код доступен на GitHub."
+  },
+  {
+    "code": "pl",
+    "language": "Polski",
+    "short": "Pobieraj obrazy, filmy i prawdziwe GIF-y z X (Twitter) jednym kliknięciem. Bez telemetrii.",
+    "detailed": "XtoGIF pobiera obrazy, filmy i GIF-y z X (Twitter) jednym kliknięciem, w oryginalnej jakości.\n\nRozszerzenie bazuje na oryginalnym Media Harvest i zachowuje wszystkie jego funkcje, dodając dwie kluczowe poprawki:\n\n• Prawdziwe GIF-y: GIF-y z X są pobierane jako pliki .gif, a nie .mp4.\n• Brak telemetrii: żadnej analityki, Sentry ani śledzenia. Żadne dane nie są wysyłane na zewnętrzne serwery.\n\nNajważniejsze funkcje:\n• Pobieranie obrazów i filmów w oryginalnej jakości.\n• Konwersja GIF-ów z X na prawdziwe pliki .gif.\n• Działa bez logowania.\n• Lokalna historia pobierania i ustawienia.\n• Konfigurowalne nazwy plików.\n• Opcjonalne automatyczne odsłanianie wrażliwych treści.\n• Opcjonalna integracja z Aria2 Explorer.\n• Bez usług zewnętrznych.\n\nXtoGIF to wolne oprogramowanie oparte na Media Harvest, z własnym cyklem wydawniczym. Kod źródłowy jest dostępny na GitHub."
+  },
+  {
+    "code": "tr",
+    "language": "Türkçe",
+    "short": "X (Twitter) görsellerini, videolarını ve gerçek GIF'lerini tek tıkla indirin. Telemetri yok.",
+    "detailed": "XtoGIF, X (Twitter) üzerindeki görselleri, videoları ve GIF'leri tek tıkla orijinal kalitesinde indirir.\n\nOrijinal Media Harvest eklentisini temel alır ve tüm özelliklerini korur; iki önemli iyileştirme ekler:\n\n• Gerçek GIF'ler: X GIF'leri .mp4 yerine .gif dosyası olarak indirilir.\n• Telemetri yok: analiz, Sentry veya izleme yok. Hiçbir veri harici sunuculara gönderilmez.\n\nÖne çıkan özellikler:\n• Görselleri ve videoları orijinal kalitede indirme.\n• X GIF'lerini gerçek .gif dosyalarına dönüştürme.\n• Giriş yapmadan çalışır.\n• Yerel indirme geçmişi ve ayarlar.\n• Özelleştirilebilir dosya adları.\n• Hassas içeriği otomatik gösterme (isteğe bağlı).\n• İsteğe bağlı Aria2 Explorer entegrasyonu.\n• Üçüncü taraf hizmeti yok.\n\nXtoGIF, Media Harvest tabanlı özgür bir yazılımdır ve kendi sürüm döngüsüne sahiptir. Kaynak kodu GitHub'da mevcuttur."
+  },
+  {
+    "code": "th",
+    "language": "ไทย",
+    "short": "ดาวน์โหลดรูปภาพ วิดีโอ และ GIF จริงจาก X (Twitter) ในคลิกเดียว ไม่มี Telemetry",
+    "detailed": "XtoGIF ดาวน์โหลดรูปภาพ วิดีโอ และ GIF จาก X (Twitter) ในคลิกเดียวด้วยคุณภาพต้นฉบับ\n\nส่วนขยายนี้พัฒนาจาก Media Harvest ต้นฉบับและคงฟีเจอร์ทั้งหมดไว้ พร้อมปรับปรุงที่สำคัญสองอย่าง:\n\n• GIF จริง: GIF จาก X จะถูกดาวน์โหลดเป็นไฟล์ .gif แทน .mp4\n• ไม่มี Telemetry: ไม่มีการวิเคราะห์ ไม่มี Sentry และไม่มีการติดตาม ไม่มีข้อมูลถูกส่งไปยังเซิร์ฟเวอร์ภายนอก\n\nฟีเจอร์หลัก:\n• ดาวน์โหลดรูปภาพและวิดีโอในคุณภาพต้นฉบับ\n• แปลง GIF จาก X เป็นไฟล์ .gif จริง\n• ใช้งานได้โดยไม่ต้องเข้าสู่ระบบ\n• ประวัติการดาวน์โหลดและการตั้งค่าจัดเก็บไว้ในเครื่อง\n• ตั้งชื่อไฟล์ได้ตามต้องการ\n• แสดงเนื้อหาที่ละเอียดอ่อนอัตโนมัติ (ไม่บังคับ)\n• เชื่อมต่อกับ Aria2 Explorer ได้ (ไม่บังคับ)\n• ไม่ใช้บริการของบุคคลที่สาม\n\nXtoGIF เป็นซอฟต์แวร์เสรีที่พัฒนาจาก Media Harvest และมีรอบการอัปเดตของตัวเอง ซอร์สโค้ดอยู่บน GitHub"
+  },
+  {
+    "code": "ja",
+    "language": "日本語",
+    "short": "X（Twitter）の画像・動画・本物のGIFをワンクリックでダウンロード。テレメトリなし。",
+    "detailed": "XtoGIFは、X（Twitter）の画像・動画・GIFをワンクリックでオリジナル品質のままダウンロードできる拡張機能です。\n\nオリジナルのMedia Harvestをベースにしており、すべての機能を引き継ぎながら、2つの大きな改善を加えています。\n\n• 本物のGIF：XのGIFを.mp4ではなく.gifファイルとしてダウンロードします。\n• テレメトリなし：分析、Sentry、トラッキングは一切ありません。外部サーバーにデータを送信しません。\n\n主な機能：\n• 画像・動画をオリジナル品質でダウンロード\n• XのGIFを本物の.gifファイルに変換\n• ログイン不要で利用可能\n• ダウンロード履歴と設定はローカルに保存\n• ファイル名のカスタマイズ\n• センシティブなコンテンツの自動表示（任意）\n• Aria2 Explorerとの連携（任意）\n• サードパーティサービス不使用\n\nXtoGIFはMedia Harvestをベースにした自由ソフトウェアで、独自のリリースサイクルで更新されています。ソースコードはGitHubで公開されています。"
+  },
+  {
+    "code": "ko",
+    "language": "한국어",
+    "short": "X(Twitter)의 이미지, 동영상, 진짜 GIF를 클릭 한 번으로 다운로드하세요. 텔레메트리 없음.",
+    "detailed": "XtoGIF는 X(Twitter)의 이미지, 동영상, GIF를 클릭 한 번으로 원본 화질로 다운로드합니다.\n\n원본 Media Harvest 확장 프로그램을 기반으로 모든 기능을 유지하면서 두 가지를 개선했습니다.\n\n• 진짜 GIF: X의 GIF를 .mp4가 아닌 .gif 파일로 다운로드합니다.\n• 텔레메트리 없음: 분석, Sentry, 추적이 없습니다. 어떤 데이터도 외부 서버로 전송하지 않습니다.\n\n주요 기능:\n• 이미지와 동영상을 원본 화질로 다운로드\n• X의 GIF를 진짜 .gif 파일로 변환\n• 로그인 없이 사용 가능\n• 다운로드 기록과 설정을 로컬에 저장\n• 파일 이름 사용자 지정\n• 민감한 콘텐츠 자동 표시(선택)\n• Aria2 Explorer 연동(선택)\n• 제3자 서비스 없음\n\nXtoGIF는 Media Harvest를 기반으로 한 자유 소프트웨어이며 독자적인 릴리스 주기로 업데이트됩니다. 소스 코드는 GitHub에서 확인할 수 있습니다."
+  },
+  {
+    "code": "zh_CN",
+    "language": "中文（中国）",
+    "short": "一键下载 X（Twitter）的图片、视频和真正的 GIF。无遥测。",
+    "detailed": "XtoGIF 可以一键下载 X（Twitter）上的图片、视频和 GIF，并保持原始画质。\n\n它基于原版 Media Harvest，保留了全部功能，并带来两项关键改进：\n\n• 真正的 GIF：X 的 GIF 会下载为 .gif 文件，而不是 .mp4。\n• 无遥测：没有分析、Sentry 或跟踪，不会向外部服务器发送任何数据。\n\n主要功能：\n• 以原始画质下载图片和视频\n• 将 X 的 GIF 转换为真正的 .gif 文件\n• 无需登录即可使用\n• 下载历史和设置保存在本地\n• 可自定义文件名\n• 自动显示敏感内容（可选）\n• 可选的 Aria2 Explorer 集成\n• 不使用第三方服务\n\nXtoGIF 是基于 Media Harvest 的自由软件，拥有独立的发布周期。源代码可在 GitHub 上获取。"
+  },
+  {
+    "code": "zh_TW",
+    "language": "中文（台灣）",
+    "short": "一鍵下載 X（Twitter）的圖片、影片和真正的 GIF。無遙測。",
+    "detailed": "XtoGIF 可以一鍵下載 X（Twitter）上的圖片、影片和 GIF，並保持原始畫質。\n\n它基於原版 Media Harvest，保留了全部功能，並帶來兩項關鍵改進：\n\n• 真正的 GIF：X 的 GIF 會下載為 .gif 檔案，而不是 .mp4。\n• 無遙測：沒有分析、Sentry 或追蹤，不會向外部伺服器傳送任何資料。\n\n主要功能：\n• 以原始畫質下載圖片和影片\n• 將 X 的 GIF 轉換為真正的 .gif 檔案\n• 無需登入即可使用\n• 下載記錄和設定保存在本機\n• 可自訂檔案名稱\n• 自動顯示敏感內容（選用）\n• 可選的 Aria2 Explorer 整合\n• 不使用第三方服務\n\nXtoGIF 是基於 Media Harvest 的自由軟體，擁有獨立的發佈週期。原始碼可在 GitHub 上取得。"
+  },
+  {
+    "code": "ar",
+    "language": "العربية",
+    "short": "نزّل الصور والفيديوهات وملفات GIF الحقيقية من X (تويتر) بنقرة واحدة. بدون تتبّع.",
+    "detailed": "يقوم XtoGIF بتنزيل الصور والفيديوهات وملفات GIF من X (تويتر) بنقرة واحدة وبالجودة الأصلية.\n\nيعتمد على إضافة Media Harvest الأصلية ويحافظ على جميع ميزاتها، مع تحسينين أساسيين:\n\n• ملفات GIF حقيقية: يتم تنزيل ملفات GIF من X بصيغة .gif بدلاً من .mp4.\n• بدون تتبّع: لا تحليلات ولا Sentry ولا تتبّع. لا تُرسل أي بيانات إلى خوادم خارجية.\n\nالميزات الرئيسية:\n• تنزيل الصور والفيديوهات بالجودة الأصلية.\n• تحويل ملفات GIF من X إلى ملفات .gif حقيقية.\n• يعمل دون تسجيل الدخول.\n• سجل التنزيلات والإعدادات محفوظ محلياً.\n• إمكانية تخصيص أسماء الملفات.\n• الكشف التلقائي عن المحتوى الحساس (اختياري).\n• تكامل اختياري مع Aria2 Explorer.\n• بدون خدمات طرف ثالث.\n\nXtoGIF برنامج حر يعتمد على Media Harvest وله دورة إصدارات خاصة به. الكود المصدري متاح على GitHub."
+  },
+  {
+    "code": "id",
+    "language": "Bahasa Indonesia",
+    "short": "Unduh gambar, video, dan GIF asli dari X (Twitter) sekali klik. Tanpa telemetri.",
+    "detailed": "XtoGIF mengunduh gambar, video, dan GIF dari X (Twitter) dengan sekali klik dalam kualitas asli.\n\nEkstensi ini didasarkan pada Media Harvest asli dan mempertahankan semua fiturnya, dengan dua peningkatan utama:\n\n• GIF asli: GIF dari X diunduh sebagai file .gif, bukan .mp4.\n• Tanpa telemetri: tidak ada analitik, Sentry, atau pelacakan. Tidak ada data yang dikirim ke server eksternal.\n\nFitur utama:\n• Unduh gambar dan video dalam kualitas asli.\n• Konversi GIF dari X menjadi file .gif asli.\n• Berfungsi tanpa masuk akun.\n• Riwayat unduhan dan pengaturan disimpan secara lokal.\n• Nama file dapat disesuaikan.\n• Tampilkan otomatis konten sensitif (opsional).\n• Integrasi opsional dengan Aria2 Explorer.\n• Tanpa layanan pihak ketiga.\n\nXtoGIF adalah perangkat lunak bebas berbasis Media Harvest dengan siklus rilis sendiri. Kode sumber tersedia di GitHub."
+  },
+  {
+    "code": "vi",
+    "language": "Tiếng Việt",
+    "short": "Tải hình ảnh, video và GIF thật từ X (Twitter) chỉ với một cú nhấp. Không telemetry.",
+    "detailed": "XtoGIF tải hình ảnh, video và GIF từ X (Twitter) chỉ với một cú nhấp, giữ nguyên chất lượng gốc.\n\nTiện ích dựa trên Media Harvest gốc và giữ lại toàn bộ tính năng, cùng hai cải tiến chính:\n\n• GIF thật: GIF từ X được tải xuống dưới dạng tệp .gif thay vì .mp4.\n• Không telemetry: không phân tích, không Sentry và không theo dõi. Không có dữ liệu nào được gửi đến máy chủ bên ngoài.\n\nTính năng chính:\n• Tải hình ảnh và video ở chất lượng gốc.\n• Chuyển GIF từ X thành tệp .gif thật.\n• Hoạt động mà không cần đăng nhập.\n• Lịch sử tải xuống và cài đặt được lưu cục bộ.\n• Tùy chỉnh tên tệp.\n• Tự động hiện nội dung nhạy cảm (tùy chọn).\n• Tích hợp tùy chọn với Aria2 Explorer.\n• Không dùng dịch vụ bên thứ ba.\n\nXtoGIF là phần mềm tự do dựa trên Media Harvest, có chu kỳ phát hành riêng. Mã nguồn có sẵn trên GitHub."
+  }
+]

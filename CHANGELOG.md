@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 - Nothing yet.
 
+## [1.0.4] - 2026-12-10
+
+### Changed
+
+- Add the new XtoGIF icon to the extension and the Chrome Web Store listing.
+- Refresh the store description in all 18 supported languages, highlighting real GIF downloads and the absence of telemetry.
+- Add store listing copies for Arabic, Indonesian, European Portuguese and Vietnamese.
+
 ## [1.0.3] - 2026-12-10
 
 ### Added

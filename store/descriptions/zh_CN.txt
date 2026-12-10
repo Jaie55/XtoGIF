@@ -1,0 +1,24 @@
+Idioma: 中文（中国） (zh_CN)
+
+Descripción corta (máx. 132 caracteres):
+一键下载 X（Twitter）的图片、视频和真正的 GIF。无遥测。
+
+Descripción detallada:
+XtoGIF 可以一键下载 X（Twitter）上的图片、视频和 GIF，并保持原始画质。
+
+它基于原版 Media Harvest，保留了全部功能，并带来两项关键改进：
+
+• 真正的 GIF：X 的 GIF 会下载为 .gif 文件，而不是 .mp4。
+• 无遥测：没有分析、Sentry 或跟踪，不会向外部服务器发送任何数据。
+
+主要功能：
+• 以原始画质下载图片和视频
+• 将 X 的 GIF 转换为真正的 .gif 文件
+• 无需登录即可使用
+• 下载历史和设置保存在本地
+• 可自定义文件名
+• 自动显示敏感内容（可选）
+• 可选的 Aria2 Explorer 集成
+• 不使用第三方服务
+
+XtoGIF 是基于 Media Harvest 的自由软件，拥有独立的发布周期。源代码可在 GitHub 上获取。

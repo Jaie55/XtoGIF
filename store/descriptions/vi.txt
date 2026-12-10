@@ -1,0 +1,24 @@
+Idioma: Tiếng Việt (vi)
+
+Descripción corta (máx. 132 caracteres):
+Tải hình ảnh, video và GIF thật từ X (Twitter) chỉ với một cú nhấp. Không telemetry.
+
+Descripción detallada:
+XtoGIF tải hình ảnh, video và GIF từ X (Twitter) chỉ với một cú nhấp, giữ nguyên chất lượng gốc.
+
+Tiện ích dựa trên Media Harvest gốc và giữ lại toàn bộ tính năng, cùng hai cải tiến chính:
+
+• GIF thật: GIF từ X được tải xuống dưới dạng tệp .gif thay vì .mp4.
+• Không telemetry: không phân tích, không Sentry và không theo dõi. Không có dữ liệu nào được gửi đến máy chủ bên ngoài.
+
+Tính năng chính:
+• Tải hình ảnh và video ở chất lượng gốc.
+• Chuyển GIF từ X thành tệp .gif thật.
+• Hoạt động mà không cần đăng nhập.
+• Lịch sử tải xuống và cài đặt được lưu cục bộ.
+• Tùy chỉnh tên tệp.
+• Tự động hiện nội dung nhạy cảm (tùy chọn).
+• Tích hợp tùy chọn với Aria2 Explorer.
+• Không dùng dịch vụ bên thứ ba.
+
+XtoGIF là phần mềm tự do dựa trên Media Harvest, có chu kỳ phát hành riêng. Mã nguồn có sẵn trên GitHub.

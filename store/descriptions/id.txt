@@ -1,0 +1,24 @@
+Idioma: Bahasa Indonesia (id)
+
+Descripción corta (máx. 132 caracteres):
+Unduh gambar, video, dan GIF asli dari X (Twitter) sekali klik. Tanpa telemetri.
+
+Descripción detallada:
+XtoGIF mengunduh gambar, video, dan GIF dari X (Twitter) dengan sekali klik dalam kualitas asli.
+
+Ekstensi ini didasarkan pada Media Harvest asli dan mempertahankan semua fiturnya, dengan dua peningkatan utama:
+
+• GIF asli: GIF dari X diunduh sebagai file .gif, bukan .mp4.
+• Tanpa telemetri: tidak ada analitik, Sentry, atau pelacakan. Tidak ada data yang dikirim ke server eksternal.
+
+Fitur utama:
+• Unduh gambar dan video dalam kualitas asli.
+• Konversi GIF dari X menjadi file .gif asli.
+• Berfungsi tanpa masuk akun.
+• Riwayat unduhan dan pengaturan disimpan secara lokal.
+• Nama file dapat disesuaikan.
+• Tampilkan otomatis konten sensitif (opsional).
+• Integrasi opsional dengan Aria2 Explorer.
+• Tanpa layanan pihak ketiga.
+
+XtoGIF adalah perangkat lunak bebas berbasis Media Harvest dengan siklus rilis sendiri. Kode sumber tersedia di GitHub.

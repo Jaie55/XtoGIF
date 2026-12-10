@@ -1,0 +1,24 @@
+Idioma: Italiano (it)
+
+Descripción corta (máx. 132 caracteres):
+Scarica immagini, video e GIF reali da X (Twitter) con un clic. Senza telemetria.
+
+Descripción detallada:
+XtoGIF scarica immagini, video e GIF da X (Twitter) con un clic, alla qualità originale.
+
+È basato sull'estensione originale Media Harvest e mantiene tutte le sue funzioni, con due miglioramenti principali:
+
+• GIF reali: i GIF di X vengono scaricati come file .gif invece che .mp4.
+• Nessuna telemetria: nessuna analisi, nessun Sentry e nessun tracciamento. Nessun dato viene inviato a server esterni.
+
+Funzioni principali:
+• Scarica immagini e video in qualità originale.
+• Converte i GIF di X in veri file .gif.
+• Funziona senza effettuare l'accesso.
+• Cronologia dei download e impostazioni salvate localmente.
+• Nomi dei file personalizzabili.
+• Rivelazione automatica dei contenuti sensibili (opzionale).
+• Integrazione opzionale con Aria2 Explorer.
+• Nessun servizio di terze parti.
+
+XtoGIF è software libero basato su Media Harvest, con un proprio ciclo di rilascio. Il codice sorgente è disponibile su GitHub.
