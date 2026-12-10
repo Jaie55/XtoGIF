@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><path d="M256.33,209.87,43.67,297.52c-16.79,6.92-30.52-1.15-30.52-17.94V133.23c0-16.79,13.73-36.18,30.52-43.1L256.33,2.48c16.79-6.92,30.52,1.15,30.52,17.94V166.77C286.85,183.56,273.12,203,256.33,209.87Z" style="fill:#414ce0"/><path d="M197.12,120.49l-94.24,39.18c-5.45,2.27-9.92,8.59-9.92,14.05h0c0,5.45,4.47,8.06,9.92,5.79l94.24-39.18c5.45-2.27,9.92-8.59,9.92-14.05h0C207,120.83,202.57,118.22,197.12,120.49Z" style="fill:#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="0" y="0" width="512" height="512" fill="#0C0A09"/>
+  <text x="236" y="232" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="178" letter-spacing="-10" fill="#FFF1E0">GIF</text>
+  <circle cx="432" cy="206" r="27" fill="#FA4E49"/>
+  <rect x="235" y="270" width="42" height="82" fill="#FA4E49"/>
+  <path d="M172 342 L340 342 L256 438 Z" fill="#FA4E49"/>
+</svg>

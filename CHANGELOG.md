@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 - Nothing yet.
 
+## [1.0.5] - 2026-12-10
+
+### Changed
+
+- Restyle the XtoGIF icon with the Raw Community accent: Moca background, cream lettering, brand-red period and download arrow.
+
 ## [1.0.4] - 2026-12-10
 
 ### Changed

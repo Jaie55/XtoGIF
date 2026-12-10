@@ -1,9 +1,9 @@
-# Ficha de Chrome Web Store — XtoGIF 1.0.4
+# Ficha de Chrome Web Store - XtoGIF 1.0.5
 
 Este directorio contiene el material listo para copiar en el Developer Dashboard:
 
-- `icon-128.png` — icono con esquinas transparentes.
-- `icon-128-solid.png` — icono con fondo sólido, si la tienda rechaza la transparencia.
+- `icon-128.png` — icono con el acento de Raw Community: fondo Moca, texto crema y rojo de marca.
+- `icon-128-solid.png` — la misma imagen, por compatibilidad si la tienda pide una versión sin transparencia.
 - `descriptions.json` — descripciones cortas y detalladas de los 18 idiomas.
 - `descriptions/<código>.txt` — un archivo por idioma, listo para copiar y pegar.
 
@@ -12,7 +12,7 @@ Este directorio contiene el material listo para copiar en el Developer Dashboard
 1. Abre el ítem en el Developer Dashboard.
 2. Entra en **Store listing / Ficha de la tienda**.
 3. En **Store icon / Icono de la tienda**, sube `icon-128.png`.
-4. Si la tienda lo rechaza por transparencia, usa `icon-128-solid.png`.
+4. Guarda los cambios.
 
 ## 2. Cambiar la descripción
 
@@ -45,10 +45,10 @@ Después de añadir cada idioma, pega su descripción corta y detallada.
 ## 3. Enviar la actualización
 
 1. Revisa **Privacy practices** y **Distribution**.
-2. Sube el paquete `x-to-gif(chrome)@1.0.4.zip`.
+2. Sube el paquete `x-to-gif(chrome)@1.0.5.zip`.
 3. Pulsa **Submit for review**.
 
-La versión del paquete debe ser superior a la que está publicada. La tienda tiene la 1.0.2; este paquete es la 1.0.4.
+La versión del paquete debe ser superior a la que está publicada. La tienda tiene la 1.0.2; este paquete es la 1.0.5.
 
 ## Notas
 
