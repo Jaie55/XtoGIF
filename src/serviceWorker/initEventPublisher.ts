@@ -17,15 +17,12 @@ import {
   setMonitorUser,
   showClientInfoInConsole,
   showUpdateMessageInConsole,
-  syncClient,
   updateSolutionQuota,
   warnInsufficientNativeSolutionQuota,
 } from '#eventHandlers'
 import { getNotifier } from '#infra/browserNotifier'
 import { getEventPublisher } from '#infra/eventPublisher'
 import { BrowserDownloadMediaFile } from '#infra/useCases/browserDownloadMediaFile'
-import LockCriteria from '#libs/locks/enums'
-import { acquireWebLock } from '#libs/locks/nativeWebLock'
 import {
   clientRepo,
   downloadRecordRepo,
@@ -47,12 +44,6 @@ const initEventPublisher = (eventPublisher?: DomainEventPublisher) => {
     usageStatisticsRepo,
     downloadRepo
   )
-  const syncClientInfoWithLock = syncClient(() =>
-    acquireWebLock(LockCriteria.ClientSync, {
-      ifAvailable: true,
-      mode: 'exclusive',
-    })
-  )(clientRepo)
   const setUser = setMonitorUser(clientRepo)
 
   publisher
@@ -69,17 +60,13 @@ const initEventPublisher = (eventPublisher?: DomainEventPublisher) => {
       async () =>
         await warningSettingsRepo.save({ ignoreFilenameOverwritten: false }),
     ])
-    .register('download:status:dispatched:aria2', [
-      increaseUsageStats,
-      syncClientInfoWithLock,
-    ])
+    .register('download:status:dispatched:aria2', increaseUsageStats)
     .register('download:status:dispatched:browser', [
       recordDispatchedDownloadConfiguration(downloadRecordRepo),
     ])
     .register('download:status:completed', [
       checkCompletedDownload(downloadRepo, downloadRecordRepo),
       increaseUsageStats,
-      syncClientInfoWithLock,
       cleanDownloadRecord,
     ])
     .register('download:status:interrupted', [
