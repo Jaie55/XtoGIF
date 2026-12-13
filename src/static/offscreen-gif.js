@@ -1,7 +1,7 @@
 'use strict'
 
-const MAX_DIM = 600 // Reducir resolución (mejora los colores drásticamente)
-const TARGET_FPS = 15 // 15 FPS es el estándar web para GIFs ligeros
+const DEFAULT_MAX_WIDTH = 600 // 0 = conservar la resolución original
+const DEFAULT_FPS = 15
 const MAX_DURATION = 0 // 0 = sin recorte de duración
 const MAX_FRAMES = 900 // salvaguarda para evitar consumo de memoria extremo
 
@@ -9,14 +9,18 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   if (message?.target !== 'mh-offscreen-gif') return false
 
   if (message.type === 'CONVERT_VIDEO_TO_GIF') {
-    convertVideoToDataUrl(message.videoUrl, message.filename)
+    convertVideoToDataUrl(
+      message.videoUrl,
+      message.filename,
+      message.gifOptions
+    )
       .then(result => sendResponse(result))
       .catch(err => sendResponse({ ok: false, error: err.message }))
     return true // respuesta asíncrona
   }
 
-  if (message.type === 'CONVERT_VIDEO_TO_GIF_AND_DOWNLOAD') {
-    convertVideoAndDownload(message)
+  if (message.type === 'CONVERT_VIDEO_TO_GIF_BLOB') {
+    convertVideoToGifBlobUrl(message)
       .then(result => sendResponse(result))
       .catch(err => sendResponse({ ok: false, error: err.message }))
     return true // respuesta asíncrona
@@ -25,61 +29,45 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   return false
 })
 
-async function convertVideoToDataUrl(videoUrl, filename) {
-  const gifBlob = await convertVideoToGifBlob(videoUrl)
+async function convertVideoToDataUrl(videoUrl, filename, gifOptions) {
+  const gifBlob = await convertVideoToGifBlob(videoUrl, gifOptions)
   const gifDataUrl = await blobToDataUrl(gifBlob)
   return { ok: true, gifDataUrl, filename }
 }
 
-async function convertVideoAndDownload(message) {
-  const gifBlob = await convertVideoToGifBlob(message.videoUrl)
+async function convertVideoToGifBlobUrl(message) {
+  const gifBlob = await convertVideoToGifBlob(
+    message.videoUrl,
+    message.gifOptions,
+    makeProgressReporter(message.notificationId)
+  )
   const blobUrl = URL.createObjectURL(gifBlob)
 
-  try {
-    const downloadId = await new Promise((resolve, reject) => {
-      if (!chrome.downloads?.download) {
-        reject(
-          new Error('La API chrome.downloads no está disponible en offscreen.')
-        )
-        return
-      }
+  // The service worker downloads this URL; keep the blob alive long enough
+  // for the browser to start reading it.
+  setTimeout(() => URL.revokeObjectURL(blobUrl), 60000)
+  return { ok: true, blobUrl, filename: message.filename }
+}
 
-      chrome.downloads.download(
-        {
-          url: blobUrl,
-          filename: message.filename,
-          saveAs: Boolean(message.saveAs),
-          conflictAction: message.conflictAction,
-        },
-        id => {
-          const lastError = chrome.runtime.lastError
-          if (lastError) {
-            reject(
-              new Error(lastError.message || 'Fallo al iniciar la descarga.')
-            )
-            return
-          }
-          if (typeof id !== 'number') {
-            reject(
-              new Error(
-                'No se obtuvo downloadId desde chrome.downloads.download.'
-              )
-            )
-            return
-          }
-          resolve(id)
-        }
-      )
-    })
-
-    return { ok: true, downloadId, filename: message.filename }
-  } finally {
-    // El navegador ya tomó la descarga; diferimos revoke para evitar cortar descargas lentas.
-    setTimeout(() => URL.revokeObjectURL(blobUrl), 60000)
+function makeProgressReporter(notificationId) {
+  let lastReported = -1
+  return progress => {
+    if (!notificationId) return
+    const rounded = Math.max(0, Math.min(100, Math.round(progress)))
+    if (rounded === lastReported) return
+    if (rounded !== 0 && rounded !== 100 && rounded % 5 !== 0) return
+    lastReported = rounded
+    chrome.runtime
+      .sendMessage({
+        target: 'mh-offscreen-gif-progress',
+        notificationId,
+        progress: rounded,
+      })
+      .catch(() => {})
   }
 }
 
-async function convertVideoToGifBlob(videoUrl) {
+async function convertVideoToGifBlob(videoUrl, gifOptions, onProgress) {
   const video = document.getElementById('vid')
   const canvas = document.getElementById('cnv')
   const ctx = canvas.getContext('2d', {
@@ -89,6 +77,14 @@ async function convertVideoToGifBlob(videoUrl) {
   if (!ctx) {
     throw new Error('No se pudo inicializar el canvas para convertir el GIF.')
   }
+
+  const maxWidth =
+    gifOptions?.maxWidth === undefined
+      ? DEFAULT_MAX_WIDTH
+      : Number(gifOptions.maxWidth) || 0
+  const requestedFps = Number(gifOptions?.fps) || DEFAULT_FPS
+  const targetFps = Math.max(1, Math.min(30, requestedFps))
+  onProgress?.(0)
 
   // Fetch y creación de blob URL en el documento offscreen (tiene DOM completo)
   const fetchResp = await fetch(videoUrl)
@@ -118,7 +114,6 @@ async function convertVideoToGifBlob(videoUrl) {
       throw new Error('Duración de video no válida.')
     }
 
-    const targetFps = TARGET_FPS
     const computedFrames = Math.ceil(duration * targetFps)
     const totalFrames = Math.max(
       1,
@@ -126,16 +121,16 @@ async function convertVideoToGifBlob(videoUrl) {
     )
     const frameInterval = duration / totalFrames
 
-    // Escalar al tamaño máximo preservando proporciones (si MAX_DIM > 0)
+    // Escalar al tamaño máximo preservando proporciones (si maxWidth > 0)
     let gW = video.videoWidth
     let gH = video.videoHeight
-    if (MAX_DIM > 0 && gW > MAX_DIM) {
-      gH = Math.round((gH * MAX_DIM) / gW)
-      gW = MAX_DIM
+    if (maxWidth > 0 && gW > maxWidth) {
+      gH = Math.round((gH * maxWidth) / gW)
+      gW = maxWidth
     }
-    if (MAX_DIM > 0 && gH > MAX_DIM) {
-      gW = Math.round((gW * MAX_DIM) / gH)
-      gH = MAX_DIM
+    if (maxWidth > 0 && gH > maxWidth) {
+      gW = Math.round((gW * maxWidth) / gH)
+      gH = maxWidth
     }
     canvas.width = gW
     canvas.height = gH
@@ -147,7 +142,8 @@ async function convertVideoToGifBlob(videoUrl) {
       gW,
       gH,
       totalFrames,
-      frameInterval
+      frameInterval,
+      onProgress
     )
     if (!frames.length) {
       throw new Error('No se pudieron capturar frames del video.')
@@ -161,6 +157,7 @@ async function convertVideoToGifBlob(videoUrl) {
 
     // Codificar GIF con el encoder puro JS
     const gifBytes = XtoGIFEncoder.encodeAnimatedGif(frames, gW, gH, delayMs)
+    onProgress?.(100)
     return new Blob([gifBytes], { type: 'image/gif' })
   } finally {
     URL.revokeObjectURL(blobUrl)
@@ -183,7 +180,8 @@ async function captureFramesBySeeking(
   width,
   height,
   totalFrames,
-  frameInterval
+  frameInterval,
+  onProgress
 ) {
   const frames = []
   for (let i = 0; i < totalFrames; i++) {
@@ -193,6 +191,7 @@ async function captureFramesBySeeking(
     })
     ctx.drawImage(video, 0, 0, width, height)
     frames.push(ctx.getImageData(0, 0, width, height))
+    onProgress?.(((i + 1) / totalFrames) * 100)
   }
   return frames
 }

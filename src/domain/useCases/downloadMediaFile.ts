@@ -8,8 +8,14 @@ import type { DownloadTarget } from '#domain/valueObjects/downloadTarget'
 import type { TweetInfo } from '#domain/valueObjects/tweetInfo'
 import type { AsyncUseCase } from './base'
 
+export type GifOptions = {
+  maxWidth: number
+  fps: number
+}
+
 export type DownloadMediaFileCommand = {
   target: DownloadTarget | DownloadConfig
+  gifOptions?: GifOptions
 }
 
 export interface DownloadMediaFileUseCase

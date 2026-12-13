@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: twitter-media-harvest (4.5.14)\n"
-"POT-Creation-Date: 2026-12-10 17:05+0800\n"
+"Project-Id-Version: x-to-gif (1.1.0)\n"
+"POT-Creation-Date: 2026-12-13 20:44+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -15,72 +15,74 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "نزّل الفيديوهات والصور من تويتر أو TweetDeck بنقرة واحدة فقط."
+msgstr ""
+"نزّل الصور والفيديوهات وملفات GIF الحقيقية من X (تويتر) بنقرة واحدة. بدون "
+"تتبّع."
 
 msgctxt "app"
 msgid "appName"
-msgstr "XtoGIF : أداة تنزيل الوسائط من X (تويتر)"
+msgstr "XtoGIF"
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:452
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:448
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "{{count}} conflicted extension(s) detected."
 msgstr "تم اكتشاف {{count}} من الإضافات المتعارضة."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:475
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:471
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid ""
 "A conflict was detected, but the extension causing it could not be "
 "identified."
 msgstr "تم اكتشاف تعارض، لكن تعذّر تحديد الإضافة المسببة له."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:524
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:520
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "All conflicted extensions have been disabled."
 msgstr "تم تعطيل جميع الإضافات المتعارضة."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:417
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:413
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is aborted."
 msgstr "تم إلغاء التشخيص."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:366
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:362
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is running..."
 msgstr "جارٍ التشخيص..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:505
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:501
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Disabling conflicted extensions..."
 msgstr "جارٍ تعطيل الإضافات المتعارضة..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:532
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:528
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to disable conflicted extensions."
 msgstr "فشل تعطيل الإضافات المتعارضة."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:351
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:347
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to list installed extensions."
 msgstr "فشل عرض قائمة الإضافات المثبتة."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:384
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:464
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:380
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:460
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "No conflicted extensions found."
 msgstr "لم يتم العثور على إضافات متعارضة."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:324
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:320
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Requesting management permission..."
 msgstr "جارٍ طلب إذن الإدارة (management)..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:335
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:492
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:331
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:488
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Required permission (management) was not granted."
 msgstr "لم يتم منح الإذن المطلوب (management)."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:316
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:312
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Scan completed."
 msgstr "اكتمل الفحص."
@@ -197,32 +199,32 @@ msgctxt "notification:tweetFetch"
 msgid "Your login session might be expired, please refresh the session."
 msgstr "ربما انتهت صلاحية جلسة تسجيل الدخول، يرجى تحديث الجلسة."
 
-#: src/pages/components/About.tsx:84
+#: src/pages/components/About.tsx:83
 msgctxt "options:about"
 msgid "Changelog"
 msgstr "سجل التغييرات"
 
-#: src/pages/components/About.tsx:137
+#: src/pages/components/About.tsx:130
 msgctxt "options:about"
 msgid "Clean Cache"
 msgstr "مسح ذاكرة التخزين المؤقت"
 
-#: src/pages/components/About.tsx:72
+#: src/pages/components/About.tsx:71
 msgctxt "options:about"
 msgid "Official website"
 msgstr "الموقع الرسمي"
 
-#: src/pages/components/About.tsx:76
+#: src/pages/components/About.tsx:75
 msgctxt "options:about"
 msgid "Privacy policy"
 msgstr "سياسة الخصوصية"
 
-#: src/pages/components/About.tsx:80
+#: src/pages/components/About.tsx:79
 msgctxt "options:about"
 msgid "Report issues"
 msgstr "الإبلاغ عن مشكلة"
 
-#: src/pages/components/About.tsx:42
+#: src/pages/components/About.tsx:41
 msgctxt "options:about"
 msgid "Version"
 msgstr "الإصدار"
@@ -270,32 +272,54 @@ msgid ""
 "with this extension."
 msgstr "سيفحص هذا التشخيص إضافاتك المثبتة التي قد تتعارض مع هذه الإضافة."
 
-#: src/pages/components/FeatureOptions.tsx:43
+#: src/pages/components/FeatureOptions.tsx:123
+msgctxt "options:features"
+msgid ""
+"Applied when an X GIF is downloaded. The download button still downloads "
+"with one click."
+msgstr "يُطبّق عند تنزيل ملف GIF من X. يظل زر التنزيل يعمل بنقرة واحدة."
+
+#: src/pages/components/FeatureOptions.tsx:92
 msgctxt "options:features"
 msgid "Auto-reveal sensitive content"
 msgstr "إظهار المحتوى الحساس تلقائيًا"
 
-#: src/pages/components/FeatureOptions.tsx:61
+#: src/pages/components/FeatureOptions.tsx:110
 msgctxt "options:features"
 msgid "Download the thumbnail when the media is video."
 msgstr "تنزيل الصورة المصغرة عندما تكون الوسائط فيديو."
 
-#: src/pages/components/FeatureOptions.tsx:60
+#: src/pages/components/FeatureOptions.tsx:109
 msgctxt "options:features"
 msgid "Download video thumbnail"
 msgstr "تنزيل الصورة المصغرة للفيديو"
 
-#: src/pages/components/FeatureOptions.tsx:53
+#: src/pages/components/FeatureOptions.tsx:120
+msgctxt "options:features"
+msgid "GIF conversion"
+msgstr "تحويل إلى GIF"
+
+#: src/pages/components/FeatureOptions.tsx:102
 msgctxt "options:features"
 msgid "Keyboard shortcut"
 msgstr "اختصار لوحة المفاتيح"
 
-#: src/pages/components/FeatureOptions.tsx:20
+#: src/pages/components/FeatureOptions.tsx:130
+msgctxt "options:features"
+msgid "Maximum resolution"
+msgstr "الحد الأقصى للدقة"
+
+#: src/pages/components/FeatureOptions.tsx:133
+msgctxt "options:features"
+msgid "Original"
+msgstr "الأصل"
+
+#: src/pages/components/FeatureOptions.tsx:69
 msgctxt "options:features"
 msgid "Use keyboard shortcut to trigger download."
 msgstr "استخدم اختصار لوحة المفاتيح لبدء التنزيل."
 
-#: src/pages/components/FeatureOptions.tsx:44
+#: src/pages/components/FeatureOptions.tsx:93
 msgctxt "options:features"
 msgid ""
 "When the tweet was flagged as sensitive content, this feature can show the "
@@ -304,25 +328,15 @@ msgstr ""
 "عندما تُصنَّف التغريدة كمحتوى حساس، تعرض هذه الميزة المحتوى المموّه "
 "تلقائيًا."
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "اشترِ لي فنجان قهوة"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "قيّمها"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
 msgid "Do you like XtoGIF?"
 msgstr "هل أعجبتك XtoGIF؟"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "أو"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -668,22 +682,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "إظهار المحتوى الحساس تلقائيًا"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "اشترِ لي فنجان قهوة!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "سجل التغييرات"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "قيّمها"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "الإبلاغ عن مشكلة"

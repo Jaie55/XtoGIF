@@ -215,6 +215,154 @@ exports[`unit test for FeatureOptions component can render properly 1`] = `
         </div>
       </label>
     </div>
+    <div
+      class="chakra-stack css-4rp9ti"
+    >
+      <p
+        class="chakra-text css-3fuzg5"
+      >
+        Translated&lt;options:features_GIF conversion&gt;
+      </p>
+      <p
+        class="chakra-text css-qljqz"
+      >
+        Translated&lt;options:features_Applied when an X GIF is downloaded. The download button still downloads with one click.&gt;
+      </p>
+    </div>
+    <div
+      class="chakra-form-control css-0"
+      role="group"
+    >
+      <div
+        class="chakra-stack css-mz2o5n"
+        style="transition: background 300ms;"
+      >
+        <p
+          class="chakra-text css-94ams3"
+        >
+          Translated&lt;options:features_Maximum resolution&gt;
+        </p>
+        <div
+          class="chakra-select__wrapper css-1aj2rwu"
+        >
+          <select
+            class="chakra-select css-1ik61og"
+            data-testid="gif-max-width-select"
+            id="field-_r_6_"
+          >
+            <option
+              value="0"
+            >
+              Translated&lt;options:features_Original&gt;
+            </option>
+            <option
+              value="480"
+            >
+              480 px
+            </option>
+            <option
+              value="600"
+            >
+              600 px
+            </option>
+            <option
+              value="720"
+            >
+              720 px
+            </option>
+            <option
+              value="1080"
+            >
+              1080 px
+            </option>
+          </select>
+          <div
+            class="chakra-select__icon-wrapper css-162mkon"
+          >
+            <svg
+              aria-hidden="true"
+              class="chakra-select__icon"
+              focusable="false"
+              role="presentation"
+              style="width: 1em; height: 1em; color: currentcolor;"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="chakra-form-control css-0"
+      role="group"
+    >
+      <div
+        class="chakra-stack css-mz2o5n"
+        style="transition: background 300ms;"
+      >
+        <p
+          class="chakra-text css-94ams3"
+        >
+          FPS
+        </p>
+        <div
+          class="chakra-select__wrapper css-1aj2rwu"
+        >
+          <select
+            class="chakra-select css-1ik61og"
+            data-testid="gif-fps-select"
+            id="field-_r_7_"
+          >
+            <option
+              value="10"
+            >
+              10
+            </option>
+            <option
+              value="12"
+            >
+              12
+            </option>
+            <option
+              value="15"
+            >
+              15
+            </option>
+            <option
+              value="20"
+            >
+              20
+            </option>
+            <option
+              value="24"
+            >
+              24
+            </option>
+          </select>
+          <div
+            class="chakra-select__icon-wrapper css-162mkon"
+          >
+            <svg
+              aria-hidden="true"
+              class="chakra-select__icon"
+              focusable="false"
+              role="presentation"
+              style="width: 1em; height: 1em; color: currentcolor;"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 `;

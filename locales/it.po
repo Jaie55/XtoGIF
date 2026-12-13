@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: twitter-media-harvest (4.5.14)\n"
-"POT-Creation-Date: 2026-12-10 17:05+0800\n"
+"Project-Id-Version: x-to-gif (1.1.0)\n"
+"POT-Creation-Date: 2026-12-13 20:44+0100\n"
 "PO-Revision-Date: 2026-03-07 00:00+0000\n"
 "Last-Translator: XtoGIF Translators <noreply@example.com>\n"
 "Language-Team: Italian\n"
@@ -13,18 +13,20 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "Scarica video e immagini da Twitter o TweetDeck con un solo clic."
+msgstr ""
+"Scarica immagini, video e GIF reali da X (Twitter) con un clic. Senza "
+"telemetria."
 
 msgctxt "app"
 msgid "appName"
-msgstr "XtoGIF: X (Twitter) - Downloader multimediale"
+msgstr "XtoGIF"
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:452
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:448
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "{{count}} conflicted extension(s) detected."
 msgstr "Rilevate {{count}} estensioni in conflitto."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:475
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:471
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid ""
 "A conflict was detected, but the extension causing it could not be "
@@ -33,54 +35,54 @@ msgstr ""
 "Rilevato un conflitto, ma non è stato possibile identificare l'estensione "
 "responsabile."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:524
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:520
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "All conflicted extensions have been disabled."
 msgstr "Tutte le estensioni in conflitto sono state disabilitate."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:417
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:413
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is aborted."
 msgstr "Diagnostica interrotta."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:366
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:362
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is running..."
 msgstr "Diagnostica in corso..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:505
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:501
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Disabling conflicted extensions..."
 msgstr "Disabilitazione delle estensioni in conflitto..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:532
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:528
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to disable conflicted extensions."
 msgstr "Impossibile disabilitare le estensioni in conflitto."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:351
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:347
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to list installed extensions."
 msgstr "Impossibile elencare le estensioni installate."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:384
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:464
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:380
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:460
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "No conflicted extensions found."
 msgstr "Nessuna estensione in conflitto trovata."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:324
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:320
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Requesting management permission..."
 msgstr "Richiesta autorizzazione di gestione..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:335
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:492
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:331
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:488
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Required permission (management) was not granted."
 msgstr "L'autorizzazione richiesta (gestione) non è stata concessa."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:316
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:312
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Scan completed."
 msgstr "Scansione completata."
@@ -201,32 +203,32 @@ msgctxt "notification:tweetFetch"
 msgid "Your login session might be expired, please refresh the session."
 msgstr "La tua sessione potrebbe essere scaduta; aggiorna la sessione."
 
-#: src/pages/components/About.tsx:84
+#: src/pages/components/About.tsx:83
 msgctxt "options:about"
 msgid "Changelog"
 msgstr "Registro delle modifiche"
 
-#: src/pages/components/About.tsx:137
+#: src/pages/components/About.tsx:130
 msgctxt "options:about"
 msgid "Clean Cache"
 msgstr "Svuota cache"
 
-#: src/pages/components/About.tsx:72
+#: src/pages/components/About.tsx:71
 msgctxt "options:about"
 msgid "Official website"
 msgstr "Sito ufficiale"
 
-#: src/pages/components/About.tsx:76
+#: src/pages/components/About.tsx:75
 msgctxt "options:about"
 msgid "Privacy policy"
 msgstr "Informativa sulla privacy"
 
-#: src/pages/components/About.tsx:80
+#: src/pages/components/About.tsx:79
 msgctxt "options:about"
 msgid "Report issues"
 msgstr "Segnala problemi"
 
-#: src/pages/components/About.tsx:42
+#: src/pages/components/About.tsx:41
 msgctxt "options:about"
 msgid "Version"
 msgstr "Versione"
@@ -278,32 +280,56 @@ msgstr ""
 "Questa diagnostica verificherà le estensioni installate che potrebbero "
 "entrare in conflitto con questa estensione."
 
-#: src/pages/components/FeatureOptions.tsx:43
+#: src/pages/components/FeatureOptions.tsx:123
+msgctxt "options:features"
+msgid ""
+"Applied when an X GIF is downloaded. The download button still downloads "
+"with one click."
+msgstr ""
+"Si applica quando scarichi un GIF da X. Il pulsante di download continua a "
+"scaricare con un clic."
+
+#: src/pages/components/FeatureOptions.tsx:92
 msgctxt "options:features"
 msgid "Auto-reveal sensitive content"
 msgstr "Mostra automaticamente i contenuti sensibili"
 
-#: src/pages/components/FeatureOptions.tsx:61
+#: src/pages/components/FeatureOptions.tsx:110
 msgctxt "options:features"
 msgid "Download the thumbnail when the media is video."
 msgstr "Scarica la miniatura quando il media è un video."
 
-#: src/pages/components/FeatureOptions.tsx:60
+#: src/pages/components/FeatureOptions.tsx:109
 msgctxt "options:features"
 msgid "Download video thumbnail"
 msgstr "Scarica la miniatura del video"
 
-#: src/pages/components/FeatureOptions.tsx:53
+#: src/pages/components/FeatureOptions.tsx:120
+msgctxt "options:features"
+msgid "GIF conversion"
+msgstr "Conversione GIF"
+
+#: src/pages/components/FeatureOptions.tsx:102
 msgctxt "options:features"
 msgid "Keyboard shortcut"
 msgstr "Scorciatoia da tastiera"
 
-#: src/pages/components/FeatureOptions.tsx:20
+#: src/pages/components/FeatureOptions.tsx:130
+msgctxt "options:features"
+msgid "Maximum resolution"
+msgstr "Risoluzione massima"
+
+#: src/pages/components/FeatureOptions.tsx:133
+msgctxt "options:features"
+msgid "Original"
+msgstr "Originale"
+
+#: src/pages/components/FeatureOptions.tsx:69
 msgctxt "options:features"
 msgid "Use keyboard shortcut to trigger download."
 msgstr "Usa una scorciatoia da tastiera per avviare il download."
 
-#: src/pages/components/FeatureOptions.tsx:44
+#: src/pages/components/FeatureOptions.tsx:93
 msgctxt "options:features"
 msgid ""
 "When the tweet was flagged as sensitive content, this feature can show the "
@@ -312,25 +338,15 @@ msgstr ""
 "Se il tweet è contrassegnato come contenuto sensibile, questa funzione può "
 "mostrare il contenuto sfocato automaticamente."
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "Offrimi un caffè"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "Valuta"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
 msgid "Do you like XtoGIF?"
 msgstr "Ti piace XtoGIF?"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "o"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -678,22 +694,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "Mostra NSFW in automatico"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "Offrimi un caffè!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "Registro delle modifiche"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "Valuta"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "Segnala problemi"

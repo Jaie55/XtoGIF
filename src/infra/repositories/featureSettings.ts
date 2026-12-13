@@ -11,6 +11,8 @@ const defaultFeature: FeatureSettings = {
   autoRevealNsfw: false,
   includeVideoThumbnail: false,
   keyboardShortcut: true,
+  gifMaxWidth: 600,
+  gifFps: 15,
 }
 
 export class FeatureSettingsRepository implements ISettingsRepository<FeatureSettings> {

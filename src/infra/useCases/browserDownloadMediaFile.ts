@@ -8,16 +8,23 @@ import BrowserDownloadIsFailed from '#domain/events/BrowserDownloadFailed'
 import type {
   DownloadMediaFileCommand,
   DownloadMediaFileUseCase,
+  GifOptions,
 } from '#domain/useCases/downloadMediaFile'
 import { DownloadConfig } from '#domain/valueObjects/downloadConfig'
 import { DownloadTarget } from '#domain/valueObjects/downloadTarget'
 import type { TweetInfo } from '#domain/valueObjects/tweetInfo'
 import ConflictAction from '#enums/ConflictAction'
+import {
+  clearGifProgressNotification,
+  makeGifProgressNotificationId,
+  startGifProgressNotification,
+} from '#infra/gifProgressNotification'
 import { downloadConfigToBrowserDownloadOptions } from '#mappers/downloadConfig'
 import { downloads, runtime } from 'webextension-polyfill'
 
 const OFFSCREEN_TARGET = 'mh-offscreen-gif'
 const OFFSCREEN_PATH = 'static/offscreen-gif.html'
+const DEFAULT_GIF_OPTIONS: GifOptions = { maxWidth: 600, fps: 15 }
 
 export class BrowserDownloadMediaFile implements DownloadMediaFileUseCase {
   #ok: boolean
@@ -59,75 +66,121 @@ export class BrowserDownloadMediaFile implements DownloadMediaFileUseCase {
         ? this.downloadTargetToConfig(command.target)
         : command.target
 
-    const normalizedConfig = await this.normalizeGifConfig(config)
-
-    const downloadId = await downloads.download(
-      downloadConfigToBrowserDownloadOptions(normalizedConfig)
-    )
-
-    if (isDownloadFailed(downloadId)) {
-      this.#events.push(
-        new BrowserDownloadIsFailed({
-          reason: (runtime.lastError as Error) ?? 'Failed to download',
-          config: normalizedConfig,
-          tweetInfo: this.targetTweet,
-        })
-      )
-      this.#ok = false
+    if (!this.shouldConvertToGif(config)) {
+      await this.downloadWithBrowser(config)
       return
     }
 
+    await this.downloadGif(command, config)
+  }
+
+  private async downloadWithBrowser(
+    config: DownloadConfig,
+    eventConfig: DownloadConfig = config
+  ): Promise<void> {
+    const downloadId = await downloads.download(
+      downloadConfigToBrowserDownloadOptions(config)
+    )
+
+    if (isDownloadFailed(downloadId)) {
+      this.failDownload(
+        eventConfig,
+        (runtime.lastError as Error) ?? 'Failed to download'
+      )
+      return
+    }
+
+    this.dispatchDownload(downloadId, eventConfig)
+  }
+
+  private async downloadGif(
+    command: DownloadMediaFileCommand,
+    config: DownloadConfig
+  ): Promise<void> {
+    const { url, filename, saveAs, conflictAction } = config.mapBy(
+      props => props
+    )
+    const notificationId = makeGifProgressNotificationId(
+      this.targetTweet.tweetId
+    )
+
+    await startGifProgressNotification(notificationId, filename)
+    try {
+      const blobUrl = await convertMp4ToGifBlobUrl({
+        videoUrl: url,
+        gifOptions: command.gifOptions ?? DEFAULT_GIF_OPTIONS,
+        notificationId,
+      })
+      const gifConfig = new DownloadConfig({
+        url: blobUrl,
+        filename,
+        saveAs,
+        conflictAction,
+      })
+
+      // Keep the original mp4 config in the event so a failed download can be
+      // retried later, when the temporary blob URL no longer exists.
+      await this.downloadWithBrowser(gifConfig, config)
+    } catch (error) {
+      this.failDownload(
+        config,
+        error instanceof Error ? error : new Error(String(error))
+      )
+    } finally {
+      await clearGifProgressNotification(notificationId)
+    }
+  }
+
+  private shouldConvertToGif(config: DownloadConfig): boolean {
+    if (!__CHROMIUM__) return false
+    const { url, filename } = config.mapBy(props => props)
+    return filename.toLowerCase().endsWith('.gif') && /\.mp4($|\?)/i.test(url)
+  }
+
+  private failDownload(config: DownloadConfig, reason: Error | string): void {
+    this.#events.push(
+      new BrowserDownloadIsFailed({
+        reason: typeof reason === 'string' ? new Error(reason) : reason,
+        config,
+        tweetInfo: this.targetTweet,
+      })
+    )
+    this.#ok = false
+  }
+
+  private dispatchDownload(downloadId: number, config: DownloadConfig): void {
     this.#events.push(
       new BrowserDownloadDispatched({
         id: downloadId,
-        config: normalizedConfig,
+        config,
         tweetInfo: this.targetTweet,
       })
     )
   }
-
-  private async normalizeGifConfig(
-    config: DownloadConfig
-  ): Promise<DownloadConfig> {
-    const { url, filename, saveAs, conflictAction } = config.mapBy(
-      props => props
-    )
-    if (!this.shouldConvertToGif(url, filename)) {
-      return config
-    }
-
-    const gifDataUrl = await convertMp4ToGifDataUrl(url, filename)
-    return new DownloadConfig({
-      url: gifDataUrl,
-      filename,
-      saveAs,
-      conflictAction,
-    })
-  }
-
-  private shouldConvertToGif(url: string, filename: string): boolean {
-    return filename.toLowerCase().endsWith('.gif') && /\.mp4($|\?)/i.test(url)
-  }
 }
 
-async function convertMp4ToGifDataUrl(
-  videoUrl: string,
-  filename: string
+type ConvertGifMessage = {
+  videoUrl: string
+  gifOptions: GifOptions
+  notificationId: string
+}
+
+async function convertMp4ToGifBlobUrl(
+  message: ConvertGifMessage
 ): Promise<string> {
   await ensureOffscreenDocument()
 
   const result = await chrome.runtime.sendMessage({
     target: OFFSCREEN_TARGET,
-    type: 'CONVERT_VIDEO_TO_GIF',
-    videoUrl,
-    filename,
+    type: 'CONVERT_VIDEO_TO_GIF_BLOB',
+    ...message,
   })
 
-  if (!result?.ok || typeof result.gifDataUrl !== 'string') {
+  if (!result?.ok || typeof result.blobUrl !== 'string') {
     throw new Error(result?.error ?? 'Failed to convert video to gif')
   }
 
-  return result.gifDataUrl
+  return result.blobUrl
 }
 
 async function ensureOffscreenDocument(): Promise<void> {

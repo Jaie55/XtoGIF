@@ -5,7 +5,6 @@ import {
   cleanDownloadRecord as cleanDownloadRecordHandler,
   ignoreFilenameOverwritten,
   increaseUsageStatistics,
-  initClient,
   notifyDownloadInterrupted,
   notifyFilenameIsOverwritten,
   notifyTweetApiError,
@@ -14,7 +13,6 @@ import {
   openTweetOfFailedDownloadInNewTab,
   recordDispatchedDownloadConfiguration,
   retryFailedDownload,
-  setMonitorUser,
   showClientInfoInConsole,
   showUpdateMessageInConsole,
   updateSolutionQuota,
@@ -33,7 +31,6 @@ import {
   usageStatisticsRepo,
   warningSettingsRepo,
 } from '#provider'
-import { runtime } from 'webextension-polyfill'
 
 const initEventPublisher = (eventPublisher?: DomainEventPublisher) => {
   const publisher = eventPublisher ?? getEventPublisher()
@@ -44,18 +41,12 @@ const initEventPublisher = (eventPublisher?: DomainEventPublisher) => {
     usageStatisticsRepo,
     downloadRepo
   )
-  const setUser = setMonitorUser(clientRepo)
 
   publisher
-    .register('runtime:status:installed', [
-      initClient(clientRepo, runtime.setUninstallURL),
-      showClientInfoInConsole(clientRepo),
-      setUser,
-    ])
+    .register('runtime:status:installed', [showClientInfoInConsole(clientRepo)])
     .register('runtime:status:updated', [
       showUpdateMessageInConsole,
       showClientInfoInConsole(clientRepo),
-      setUser,
       async () => await nativeFetchTweetSolution.clearCacheStorage(),
       async () =>
         await warningSettingsRepo.save({ ignoreFilenameOverwritten: false }),
@@ -102,7 +93,6 @@ const initEventPublisher = (eventPublisher?: DomainEventPublisher) => {
       'notification:tweetFetchError:viewButton:clicked',
       openFailedTweetInNewTab
     )
-    .register('client:synced', setUser)
     .register('download:status:failed:browser', [
       // TODO: Handle brower download failed event
     ])

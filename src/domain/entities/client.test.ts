@@ -35,19 +35,4 @@ describe('unit test for client entity.', () => {
     expect(client.syncToken).toBe('another_token')
     expect(client.events.some(event => event instanceof ClientWasSynced))
   })
-
-  it('can provide unsinstall url', () => {
-    const clientId = new ClientUUID(crypto.randomUUID())
-    const client = new Client(clientId, {
-      uninstallCode: 'code',
-      syncedAt: Date.now(),
-      syncToken: 'token',
-      usageStatistics: generateUsageStatistics(),
-    })
-
-    const url = new URL(client.uninstallUrl)
-
-    expect(url.pathname).toMatch('/v1/clients/' + clientId.value + '/uninstall')
-    expect(url.searchParams.get('uninstallCode')).toBe('code')
-  })
 })

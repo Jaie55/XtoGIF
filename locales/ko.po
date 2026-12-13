@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: twitter-media-harvest (4.5.14)\n"
-"POT-Creation-Date: 2026-12-10 17:05+0800\n"
+"Project-Id-Version: x-to-gif (1.1.0)\n"
+"POT-Creation-Date: 2026-12-13 20:44+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -13,72 +13,72 @@ msgstr ""
 
 msgctxt "app"
 msgid "appDesc"
-msgstr "트위터 또는 TweetDeck에서 비디오와 이미지를 한 번의 클릭으로 다운로드하세요."
+msgstr "X(Twitter)의 이미지, 동영상, 진짜 GIF를 클릭 한 번으로 다운로드하세요. 텔레메트리 없음."
 
 msgctxt "app"
 msgid "appName"
-msgstr "XtoGIF : X (트위터) 미디어 다운로더"
+msgstr "XtoGIF"
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:452
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:448
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "{{count}} conflicted extension(s) detected."
 msgstr "{{count}}개의 충돌하는 확장 프로그램이 감지되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:475
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:471
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid ""
 "A conflict was detected, but the extension causing it could not be "
 "identified."
 msgstr "충돌이 감지되었지만 원인이 되는 확장 프로그램을 확인하지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:524
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:520
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "All conflicted extensions have been disabled."
 msgstr "충돌하는 모든 확장 프로그램이 비활성화되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:417
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:413
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is aborted."
 msgstr "진단이 중단되었습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:366
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:362
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Diagnostic is running..."
 msgstr "진단 실행 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:505
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:501
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Disabling conflicted extensions..."
 msgstr "충돌하는 확장 프로그램을 비활성화하는 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:532
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:528
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to disable conflicted extensions."
 msgstr "충돌하는 확장 프로그램을 비활성화하지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:351
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:347
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Failed to list installed extensions."
 msgstr "설치된 확장 프로그램 목록을 가져오지 못했습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:384
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:464
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:380
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:460
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "No conflicted extensions found."
 msgstr "충돌하는 확장 프로그램이 없습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:324
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:320
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Requesting management permission..."
 msgstr "관리 권한을 요청하는 중..."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:335
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:492
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:331
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:488
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Required permission (management) was not granted."
 msgstr "필요한 권한(관리)이 부여되지 않았습니다."
 
-#: src/pages/hooks/useExtensionConflictDiagnostic.ts:316
+#: src/pages/hooks/useExtensionConflictDiagnostic.ts:312
 msgctxt "hook:useExtensionConflictDiagnostic"
 msgid "Scan completed."
 msgstr "스캔이 완료되었습니다."
@@ -195,32 +195,32 @@ msgctxt "notification:tweetFetch"
 msgid "Your login session might be expired, please refresh the session."
 msgstr "로그인 세션이 만료되었을 수 있습니다. 페이지를 새로고침해주세요."
 
-#: src/pages/components/About.tsx:84
+#: src/pages/components/About.tsx:83
 msgctxt "options:about"
 msgid "Changelog"
 msgstr "변경 기록"
 
-#: src/pages/components/About.tsx:137
+#: src/pages/components/About.tsx:130
 msgctxt "options:about"
 msgid "Clean Cache"
 msgstr "캐시 삭제"
 
-#: src/pages/components/About.tsx:72
+#: src/pages/components/About.tsx:71
 msgctxt "options:about"
 msgid "Official website"
 msgstr "공식 웹사이트"
 
-#: src/pages/components/About.tsx:76
+#: src/pages/components/About.tsx:75
 msgctxt "options:about"
 msgid "Privacy policy"
 msgstr "개인정보 보호정책"
 
-#: src/pages/components/About.tsx:80
+#: src/pages/components/About.tsx:79
 msgctxt "options:about"
 msgid "Report issues"
 msgstr "문제 보고"
 
-#: src/pages/components/About.tsx:42
+#: src/pages/components/About.tsx:41
 msgctxt "options:about"
 msgid "Version"
 msgstr "버전"
@@ -266,57 +266,69 @@ msgid ""
 "with this extension."
 msgstr "이 진단은 이 확장 프로그램과 충돌할 수 있는 설치된 확장 프로그램을 확인합니다."
 
-#: src/pages/components/FeatureOptions.tsx:43
+#: src/pages/components/FeatureOptions.tsx:123
+msgctxt "options:features"
+msgid ""
+"Applied when an X GIF is downloaded. The download button still downloads "
+"with one click."
+msgstr "X의 GIF를 다운로드할 때 적용됩니다. 다운로드 버튼은 계속 한 번의 클릭으로 작동합니다."
+
+#: src/pages/components/FeatureOptions.tsx:92
 msgctxt "options:features"
 msgid "Auto-reveal sensitive content"
 msgstr "민감한 콘텐츠 자동 표시"
 
-#: src/pages/components/FeatureOptions.tsx:61
+#: src/pages/components/FeatureOptions.tsx:110
 msgctxt "options:features"
 msgid "Download the thumbnail when the media is video."
 msgstr "미디어가 비디오일 때 썸네일을 다운로드합니다."
 
-#: src/pages/components/FeatureOptions.tsx:60
+#: src/pages/components/FeatureOptions.tsx:109
 msgctxt "options:features"
 msgid "Download video thumbnail"
 msgstr "비디오 썸네일 다운로드"
 
-#: src/pages/components/FeatureOptions.tsx:53
+#: src/pages/components/FeatureOptions.tsx:120
+msgctxt "options:features"
+msgid "GIF conversion"
+msgstr "GIF 변환"
+
+#: src/pages/components/FeatureOptions.tsx:102
 msgctxt "options:features"
 msgid "Keyboard shortcut"
 msgstr "키보드 단축키"
 
-#: src/pages/components/FeatureOptions.tsx:20
+#: src/pages/components/FeatureOptions.tsx:130
+msgctxt "options:features"
+msgid "Maximum resolution"
+msgstr "최대 해상도"
+
+#: src/pages/components/FeatureOptions.tsx:133
+msgctxt "options:features"
+msgid "Original"
+msgstr "원본"
+
+#: src/pages/components/FeatureOptions.tsx:69
 msgctxt "options:features"
 msgid "Use keyboard shortcut to trigger download."
 msgstr "키보드 단축키를 사용하여 다운로드를 트리거합니다."
 
-#: src/pages/components/FeatureOptions.tsx:44
+#: src/pages/components/FeatureOptions.tsx:93
 msgctxt "options:features"
 msgid ""
 "When the tweet was flagged as sensitive content, this feature can show the "
 "blurred content automatically."
 msgstr "트윗이 민감한 콘텐츠로 표시되었을 때 이 기능은 흐린 콘텐츠를 자동으로 표시할 수 있습니다."
 
-#: src/pages/components/FootBar.tsx:58
-msgctxt "options:footBar:button"
-msgid "Buy me a coffee"
-msgstr "소주 한잔 사주기"
-
-#: src/pages/components/FootBar.tsx:39
+#: src/pages/components/FootBar.tsx:35
 msgctxt "options:footBar:button"
 msgid "Rate it"
 msgstr "평가하기"
 
-#: src/pages/components/FootBar.tsx:26
+#: src/pages/components/FootBar.tsx:23
 msgctxt "options:footBar:text"
 msgid "Do you like XtoGIF?"
 msgstr "XtoGIF가 마음에 드시나요?"
-
-#: src/pages/components/FootBar.tsx:42
-msgctxt "options:footBar:text"
-msgid "or"
-msgstr "또는"
 
 #: src/pages/components/GeneralOptions.tsx:230
 msgctxt "options:general"
@@ -656,22 +668,17 @@ msgctxt "popup"
 msgid "Auto-Reveal NSFW"
 msgstr "민감 미디어 자동 표시"
 
-#: src/pages/app/Popup.tsx:204
-msgctxt "popup"
-msgid "Buy me a coffee!"
-msgstr "소주 한잔 사주세요!"
-
-#: src/pages/app/Popup.tsx:186
+#: src/pages/app/Popup.tsx:184
 msgctxt "popup"
 msgid "Changelog"
 msgstr "변경 기록"
 
-#: src/pages/app/Popup.tsx:116
+#: src/pages/app/Popup.tsx:115
 msgctxt "popup"
 msgid "Rate it"
 msgstr "평가하기"
 
-#: src/pages/app/Popup.tsx:123
+#: src/pages/app/Popup.tsx:122
 msgctxt "popup"
 msgid "Report issues"
 msgstr "문제 보고"

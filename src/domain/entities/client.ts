@@ -5,7 +5,6 @@
  */
 import ClientWasSynced from '#domain/events/ClientWasSynced'
 import type { UsageStatistics } from '#domain/valueObjects/usageStatistics'
-import { makeApiUrl } from '#helpers/clientApiUrl'
 import { isProduction } from '#helpers/env'
 import { TimeHelper } from '#helpers/time'
 import { Entity, EntityId } from './base'
@@ -37,12 +36,6 @@ export class Client
 
   get syncToken() {
     return this.props.syncToken
-  }
-
-  get uninstallUrl() {
-    return makeApiUrl('/v1/clients/' + this.id.value + '/uninstall', {
-      uninstallCode: this.props.uninstallCode,
-    }).href
   }
 
   /**

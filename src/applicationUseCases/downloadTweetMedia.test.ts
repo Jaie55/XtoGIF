@@ -10,6 +10,7 @@ import { FilenameSetting } from '#domain/valueObjects/filenameSetting'
 import { AggregationToken } from '#domain/valueObjects/filenameSetting'
 import { Tweet } from '#domain/valueObjects/tweet'
 import { TweetInfo } from '#domain/valueObjects/tweetInfo'
+import { TweetMedia } from '#domain/valueObjects/tweetMedia'
 import { TweetUser } from '#domain/valueObjects/tweetUser'
 import PatternToken from '#enums/patternToken'
 import { MockTweetResponseCache } from '#mocks/caches/tweetResponseCache'
@@ -151,6 +152,47 @@ describe('DownloadTweetMedia', () => {
       // Assert
       expect(result).toBe(true)
       expect(mockAria2DownloadBuilder).toHaveBeenCalled()
+    })
+
+    it('uses the browser downloader for animated gifs when aria2 is enabled', async () => {
+      jest.spyOn(mockDownloadSettingsRepo, 'get').mockResolvedValueOnce({
+        ...generateDownloadSettings(),
+        enableAria2: true,
+        askWhereToSave: false,
+      })
+      jest.spyOn(mockDownloadHistoryRepo, 'save').mockResolvedValueOnce()
+
+      const gifTweet = new Tweet({
+        content: '',
+        id: '456',
+        createdAt: new Date(),
+        hashtags: [],
+        user: mockTweetUser,
+        images: [],
+        videos: [
+          new TweetMedia({
+            index: 0,
+            type: 'animated_gif',
+            url: 'https://video.twimg.com/tweet_video/example.mp4',
+          }),
+        ],
+      })
+      jest
+        .spyOn(mockNativeFetchTweetSolution, 'process')
+        .mockResolvedValueOnce(toSuccessResult(gifTweet))
+
+      const browserBuilder = jest.spyOn(mockDownloaderBuilder, 'browser')
+      const aria2Builder = jest.spyOn(mockDownloaderBuilder, 'aria2')
+      jest.spyOn(mockDownloadMediaFile, 'process').mockResolvedValueOnce()
+
+      const result = await downloadTweetMedia.process({
+        tweetInfo: mockTweetInfo,
+        xTransactionIdProvider: mockXTransactionIdProvider,
+      })
+
+      expect(result).toBe(true)
+      expect(browserBuilder).toHaveBeenCalled()
+      expect(aria2Builder).not.toHaveBeenCalled()
     })
 
     it('should handle tweet not found error', async () => {

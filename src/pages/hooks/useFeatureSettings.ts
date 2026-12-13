@@ -11,7 +11,10 @@ import { useCallback } from 'react'
 type Toggler = Record<
   'nsfw' | 'thumbnail' | 'keyboardShortcut',
   () => Promise<void>
->
+> & {
+  gifMaxWidth: (value: number) => Promise<void>
+  gifFps: (value: number) => Promise<void>
+}
 
 const useFeatureSettings = (
   featureSettingsRepo: ISettingsRepository<FeatureSettings>
@@ -42,12 +45,24 @@ const useFeatureSettings = (
     [featureSettings.keyboardShortcut, featureSettingsRepo]
   )
 
+  const setGifMaxWidth = useCallback(
+    (value: number) => featureSettingsRepo.save({ gifMaxWidth: value }),
+    [featureSettingsRepo]
+  )
+
+  const setGifFps = useCallback(
+    (value: number) => featureSettingsRepo.save({ gifFps: value }),
+    [featureSettingsRepo]
+  )
+
   return [
     featureSettings,
     {
       nsfw: toggleRevealNsfw,
       thumbnail: toggleThumbnail,
       keyboardShortcut: toggleKeyboardShortcut,
+      gifMaxWidth: setGifMaxWidth,
+      gifFps: setGifFps,
     },
   ]
 }

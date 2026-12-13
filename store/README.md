@@ -1,4 +1,4 @@
-# Ficha de Chrome Web Store - XtoGIF 1.0.6
+# Ficha de Chrome Web Store - XtoGIF 1.1.0
 
 Este directorio contiene el material listo para copiar en el Developer Dashboard:
 
@@ -45,10 +45,14 @@ Después de añadir cada idioma, pega su descripción corta y detallada.
 ## 3. Enviar la actualización
 
 1. Revisa **Privacy practices** y **Distribution**.
-2. Sube el paquete `x-to-gif(chrome)@1.0.6.zip`.
+2. Sube el paquete `x-to-gif(chrome)@1.1.0.zip`.
 3. Pulsa **Submit for review**.
 
-La versión del paquete debe ser superior a la que está publicada. La tienda tiene la 1.0.2; este paquete es la 1.0.6.
+La versión del paquete debe ser superior a la que está publicada. La tienda tiene la 1.0.2; este paquete es la 1.1.0.
+
+## Capturas nuevas
+
+Además de `options-popup-full.png` y `options-features.png`, añade `options-gif.png` como tercera captura localizada en inglés, japonés y chino. Muestra los ajustes de resolución y FPS del GIF.
 
 ## Notas
 

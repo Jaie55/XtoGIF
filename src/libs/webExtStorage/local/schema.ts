@@ -7,7 +7,6 @@ import type {
   ClientInfo,
   DownloadSettings,
   FeatureSettings,
-  SentryExceptionRecord,
   SolutionQuotaCollection,
   V4Statistics,
   WarningSettings,
@@ -20,7 +19,6 @@ export interface LocalStorageSchema
     DownloadSettings,
     ClientInfo,
     V4Statistics,
-    SentryExceptionRecord,
     WarningSettings,
     SolutionQuotaCollection,
     XTransactionIdCollection {}

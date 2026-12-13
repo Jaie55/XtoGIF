@@ -4,7 +4,6 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/.
  */
 import type PatternToken from '#enums/patternToken'
-import type { CognitoIdentityCredentials } from '@aws-sdk/credential-provider-cognito-identity'
 
 type V4Statistics = {
   downloadCount: number
@@ -32,6 +31,8 @@ type FeatureSettings = {
   autoRevealNsfw: boolean
   includeVideoThumbnail: boolean
   keyboardShortcut: boolean
+  gifMaxWidth: number
+  gifFps: number
 }
 
 type AggregationToken = '{account}'
@@ -42,23 +43,6 @@ type V4FilenameSettings = {
   filenamePattern: PatternToken[]
   fileAggregation: boolean
   groupBy: AggregationToken
-}
-
-type AWSCredentials = Omit<CognitoIdentityCredentials, 'expiration'> & {
-  expiration: number
-}
-
-type AWSCredentialsItem = {
-  awsCredential: AWSCredentials
-}
-
-type SentryLastException = {
-  message: string
-  timestamp: number
-}
-
-type SentryExceptionRecord = {
-  lastException: SentryLastException
 }
 
 type SolutionQuota = {

@@ -37,7 +37,6 @@ export const enum UtmSource {
 
 export const enum UtmContent {
   RateButton = 'rate-btn',
-  SupportButton = 'support-btn',
   IntegrationLink = 'integration-link',
 }
 

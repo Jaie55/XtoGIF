@@ -89,6 +89,9 @@ test-results/
 bdd-gen/
 .bdd-gen/
 
+# Release artifacts
+dist/
+
 # yarn related
 
 .yarn/*

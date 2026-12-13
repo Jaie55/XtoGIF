@@ -8,6 +8,8 @@ export class MockFeatureSettingsRepository implements ISettingsRepository<Featur
       autoRevealNsfw: false,
       includeVideoThumbnail: false,
       keyboardShortcut: true,
+      gifMaxWidth: 600,
+      gifFps: 15,
     }
   }
   async get(): Promise<FeatureSettings> {
@@ -24,6 +26,8 @@ export class MockFeatureSettingsRepository implements ISettingsRepository<Featur
       autoRevealNsfw: false,
       includeVideoThumbnail: false,
       keyboardShortcut: true,
+      gifMaxWidth: 600,
+      gifFps: 15,
     }
   }
 }

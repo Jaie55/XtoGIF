@@ -113,7 +113,7 @@ export class DownloadTweetMedia implements AsyncUseCase<
   private async processDownload(tweetInfo: TweetInfo, tweet: Tweet) {
     await this.saveDownloadHistory(tweetToDownloadHistory(tweet))
 
-    const downloader = await this.buildDownloader(tweetInfo)
+    const downloader = await this.buildDownloader(tweetInfo, tweet)
     const downloadCommands = await this.createDownloadCommands(tweet)
 
     await Promise.allSettled(
@@ -127,14 +127,16 @@ export class DownloadTweetMedia implements AsyncUseCase<
 
   private async createDownloadCommands(tweet: Tweet) {
     const filenameSetting = await this.infra.filenameSettingRepo.get()
-    const { includeVideoThumbnail } = await this.infra.featureSettingsRepo.get()
+    const { includeVideoThumbnail, gifMaxWidth, gifFps } =
+      await this.infra.featureSettingsRepo.get()
     const thumbnaildShouldBeIncluded = (mediaFile: TweetMediaFile) =>
       includeVideoThumbnail || !mediaFile.isThumbnail
+    const gifOptions = { maxWidth: gifMaxWidth, fps: gifFps }
 
     return tweetToAvailableTweetMediaFiles(tweet)
       .filter(thumbnaildShouldBeIncluded)
       .map(tweetMediaFileToDownloadTargetWithFilenameSettting(filenameSetting))
-      .map(downloadTargetToDownloadCommand)
+      .map(downloadTargetToDownloadCommand(gifOptions))
   }
 
   private async failDownload(
@@ -181,13 +183,18 @@ export class DownloadTweetMedia implements AsyncUseCase<
     }
   }
 
-  private async buildDownloader(tweetInfo: TweetInfo) {
+  private async buildDownloader(tweetInfo: TweetInfo, tweet: Tweet) {
     const { enableAria2, askWhereToSave } =
       await this.infra.downloadSettingsRepo.get()
 
-    const buildDownloaderWith = enableAria2
-      ? this.infra.downloaderBuilder.aria2
-      : this.infra.downloaderBuilder.browser
+    // Aria2 cannot transcode animated GIFs. Use the browser downloader for
+    // tweets that need the offscreen GIF conversion.
+    const needsGifConversion =
+      __CHROMIUM__ && tweet.videos.some(media => media.isAnimatedGif)
+    const buildDownloaderWith =
+      enableAria2 && !needsGifConversion
+        ? this.infra.downloaderBuilder.aria2
+        : this.infra.downloaderBuilder.browser
 
     return buildDownloaderWith({
       targetTweet: tweetInfo,
@@ -210,9 +217,9 @@ const tweetMediaFileToDownloadTargetWithFilenameSettting =
       filename: filenameSetting.makeFilename(mediaFile),
     })
 
-const downloadTargetToDownloadCommand = (
-  target: DownloadTarget
-): DownloadMediaFileCommand => ({ target })
+const downloadTargetToDownloadCommand =
+  (gifOptions: DownloadMediaFileCommand['gifOptions']) =>
+  (target: DownloadTarget): DownloadMediaFileCommand => ({ target, gifOptions })
 
 /**
  * Ensures that the error cause has a numeric code property.

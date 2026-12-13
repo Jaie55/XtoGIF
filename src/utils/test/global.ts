@@ -12,7 +12,6 @@ export function setFirefox() {
     __CHROMIUM__: false,
     __SAFARI__: false,
     __LOGGING__: false,
-    __METRICS__: false,
   })
 }
 
@@ -30,6 +29,5 @@ export function setChromium() {
     __CHROMIUM__: true,
     __SAFARI__: false,
     __LOGGING__: false,
-    __METRICS__: false,
   })
 }
